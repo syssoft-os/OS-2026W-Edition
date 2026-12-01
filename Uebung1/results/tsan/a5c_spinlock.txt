@@ -1,0 +1,11 @@
+
+--- Ergebnis ---
+Test:             Zaehler
+Synchronisation:  Spinlock
+Threads:          4
+Arbeitsverteilung: gleichmaessig
+Wall-Clock-Time:  0.072242 Sekunden
+CPU-Zeit:         0.268301 Sekunden
+Zaehler:          40000
+Erwartet:         40000
+Korrekt:          JA

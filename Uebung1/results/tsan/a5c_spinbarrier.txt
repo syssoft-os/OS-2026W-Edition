@@ -1,0 +1,8 @@
+
+--- Ergebnis ---
+Test:             Barrier
+Synchronisation:  Spin Barrier
+Threads:          4
+Arbeitsverteilung: ungleichmaessig
+Wall-Clock-Time:  0.001450 Sekunden
+CPU-Zeit:         0.005314 Sekunden

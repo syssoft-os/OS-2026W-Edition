@@ -1,0 +1,20 @@
+# Abgegeben werden nur: Quellcode, Makefile, README.md, Bericht (PDF),
+# test.sh / tsan.sh und die Ergebnisse in results/ (ohne Rohdaten).
+
+# Kompilierte Programme (werden mit make erzeugt)
+build/
+*.dSYM/
+.DS_Store
+
+# Ausarbeitung: nur die fertige PDF abgeben, keine LaTeX-Quellen/Hilfsdateien
+Ausarbeitung/*
+!Ausarbeitung/main.pdf
+
+# Aufgabenblatt liegt bereits im Kurs-Repository
+OS-2026W-Uebungsblatt-1.pdf
+
+# Messskripte und Rohdaten
+bench.sh
+summarize.py
+results/raw/
+results/bench_log.txt

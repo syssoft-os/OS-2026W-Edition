@@ -1,0 +1,2 @@
+Endstand: 400000
+Erwartet: 400000 -> korrekt

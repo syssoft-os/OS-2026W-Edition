@@ -1,0 +1,106 @@
+### a1 Mutex, 1 Threads  ($ build/opt/a1 2 1 100000)
+2,1,100000,100000,100000,ja,0.000724,0.000724
+
+### a1 lokale Zaehler, 1 Threads  ($ build/opt/a1 3 1 100000)
+3,1,100000,100000,100000,ja,0.000086,0.000085
+
+### a1 Mutex, 2 Threads  ($ build/opt/a1 2 2 100000)
+2,2,100000,200000,200000,ja,0.002619,0.004142
+
+### a1 lokale Zaehler, 2 Threads  ($ build/opt/a1 3 2 100000)
+3,2,100000,200000,200000,ja,0.000127,0.000225
+
+### a1 Mutex, 4 Threads  ($ build/opt/a1 2 4 100000)
+2,4,100000,400000,400000,ja,0.007691,0.021970
+
+### a1 lokale Zaehler, 4 Threads  ($ build/opt/a1 3 4 100000)
+3,4,100000,400000,400000,ja,0.000142,0.000455
+
+### a1 Mutex, 10 Threads  ($ build/opt/a1 2 10 100000)
+2,10,100000,1000000,1000000,ja,0.014801,0.108511
+
+### a1 lokale Zaehler, 10 Threads  ($ build/opt/a1 3 10 100000)
+3,10,100000,1000000,1000000,ja,0.000255,0.001483
+
+### a1 Mutex, 20 Threads  ($ build/opt/a1 2 20 100000)
+2,20,100000,2000000,2000000,ja,0.031503,0.252225
+
+### a1 lokale Zaehler, 20 Threads  ($ build/opt/a1 3 20 100000)
+3,20,100000,2000000,2000000,ja,0.000429,0.002708
+
+### a2 1 1 1 1000  ($ build/opt/a2 1 1 1 1000)
+1,1,1,1000,ja
+
+### a2 1 4 1 1000  ($ build/opt/a2 1 4 1 1000)
+1,4,1,1000,ja
+
+### a2 1 1 4 1000  ($ build/opt/a2 1 1 4 1000)
+1,1,4,1000,ja
+
+### a2 1 4 4 1000  ($ build/opt/a2 1 4 4 1000)
+1,4,4,1000,ja
+
+### a2 2 8 2 1000  ($ build/opt/a2 2 8 2 1000)
+2,8,2,1000,ja
+
+### a2 4 2 8 1000  ($ build/opt/a2 4 2 8 1000)
+4,2,8,1000,ja
+
+### a2 16 8 8 10000  ($ build/opt/a2 16 8 8 10000)
+16,8,8,10000,ja
+
+### a2 1 3 5 1  ($ build/opt/a2 1 3 5 1)
+1,3,5,1,ja
+
+### a3 sicher, 10 Transfers/Thread  ($ build/opt/a3 -q)
+
+Gesamtguthaben: 4000
+Überweisungen: 40 erfolgreich, 0 abgelehnt, 40 vorgeschlagen
+Alle Invarianten erfüllt!
+
+### a3 sicher, 100000 Transfers/Thread  ($ build/opt/a3 100000 -q)
+
+Gesamtguthaben: 4000
+Überweisungen: 385041 erfolgreich, 14959 abgelehnt, 400000 vorgeschlagen
+Alle Invarianten erfüllt!
+
+### a3 deadlock (Exit 2 = Deadlock erkannt)  ($ build/opt/a3 deadlock 1000 -q)
+DEADLOCK: seit 1 s kein Fortschritt nach 213 Überweisungen (Sperrreihenfolge von -> nach)
+
+### a4a einzelner Teilnehmer  ($ build/opt/a4a 1 1000 0 -q)
+1,1000,0,0,ja
+
+### a4a viele kurze Runden, 8 Threads  ($ build/opt/a4a 8 100000 0 -q)
+8,100000,0,0,ja
+
+### a4a viele kurze Runden, 20 Threads  ($ build/opt/a4a 20 10000 0 -q)
+20,10000,0,0,ja
+
+### a4a ungleich schnell, 4 Threads  ($ build/opt/a4a 4 20 2000 -q)
+4,20,2000,0,ja
+
+### a4b 100x100, 4 Threads  ($ build/opt/a4b 100 100 4 500)
+100,100,4,500,0.003825,0.008659,0.016320,0.442,0.000e+00,ja
+
+### a4b 10x10, 16 Threads (leere Threads)  ($ build/opt/a4b 10 10 16 100)
+10,10,16,100,0.000003,0.013240,0.071171,0.000,0.000e+00,ja
+
+### a4b 3x3, 1 Thread  ($ build/opt/a4b 3 3 1 10)
+3,3,1,10,0.000001,0.000042,0.000041,0.024,0.000e+00,ja
+
+### a5a Spinlock-Zaehler  ($ build/opt/a5a)
+Endstand: 400000
+Erwartet: 400000 -> korrekt
+
+### a5b Spin-Gitter 100x100, 4 Threads  ($ build/opt/a5b 100 100 4 500 spin)
+spin,100,100,4,500,0.000856,0.003243,0.000e+00,ja
+
+### a5b Spin-Gitter 10x10, 16 Threads  ($ build/opt/a5b 10 10 16 100 spin)
+spin,10,10,16,100,1.575921,15.149372,0.000e+00,ja
+
+### a5c Spinlock uneven  ($ build/opt/a5c counter spin 4 100000 uneven)
+CPU-Zeit:         0.153636 Sekunden
+Zaehler:          1000000
+Erwartet:         1000000
+Korrekt:          JA
+

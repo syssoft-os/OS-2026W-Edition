@@ -1,0 +1,9 @@
+Datum:            2026-11-30 14:02
+CPU:              Apple M5
+Physische Kerne:  10 (Performance: 4, Effizienz: 6)
+Logische CPUs:    10
+RAM:              16 GiB
+Betriebssystem:   macOS 27.2.1 (27.2.0)
+Compiler:         Apple clang version 21.0.0 (clang-2100.4.1.1)
+Flags:             -O2 -Wall -Wextra -std=c11 -D_DEFAULT_SOURCE -pthread
+Wiederholungen:   10 (+1 nicht gewerteter Aufwärmlauf je Konfiguration)

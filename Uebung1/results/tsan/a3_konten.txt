@@ -1,0 +1,18 @@
+
+--- Aktuelle Gesamtübersicht ---
+Konto 0: 1075
+Konto 1: 990
+Konto 2: 355
+Konto 3: 1580
+Gesamtguthaben: 4000
+
+
+--- Endgültige Kontostände ---
+Konto 0: 1518
+Konto 1: 1221
+Konto 2: 1134
+Konto 3: 127
+
+Gesamtguthaben: 4000
+Überweisungen: 3892 erfolgreich, 108 abgelehnt, 4000 vorgeschlagen
+Alle Invarianten erfüllt!

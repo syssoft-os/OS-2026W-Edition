@@ -1,0 +1,22 @@
+==================
+WARNING: ThreadSanitizer: data race (pid=39270)
+  Write of size 8 at 0x00010468c048 by thread T2:
+    #0 worker1 main.c:30 (a1:arm64+0x10000070c)
+
+  Previous write of size 8 at 0x00010468c048 by thread T1:
+    #0 worker1 main.c:30 (a1:arm64+0x10000070c)
+
+  Location is global 'counter' at 0x00010468c048 (a1+0x100008048)
+
+  Thread T2 (tid=1210625, running) created by main thread at:
+    #0 pthread_create <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x33bac)
+    #1 main main.c:94 (a1:arm64+0x100000af8)
+
+  Thread T1 (tid=1210624, finished) created by main thread at:
+    #0 pthread_create <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x33bac)
+    #1 main main.c:94 (a1:arm64+0x100000af8)
+
+SUMMARY: ThreadSanitizer: data race main.c:30 in worker1
+==================
+1,4,100000,200000,400000,nein,0.143377,0.005741
+ThreadSanitizer: reported 1 warnings
