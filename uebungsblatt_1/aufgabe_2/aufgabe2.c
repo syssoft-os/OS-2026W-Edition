@@ -153,6 +153,6 @@ int main(int argc, char* argv[]) {
         // clang -Wall -O0 aufgabe2.c -o aufgabe2
 
     // Code ausführen: 
-        // ./aufgabe1 kapazität produzenten konsumenten elemente_pro_produzent 
+        // ./aufgabe2 kapazität produzenten konsumenten elemente_pro_produzent 
 }
 
