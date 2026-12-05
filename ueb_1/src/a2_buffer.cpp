@@ -4,6 +4,7 @@
 #include <pthread.h>
 
 #include "experiment_runner.h"
+#include "helpers.h"
 
 using namespace std;
 
@@ -12,28 +13,18 @@ struct BoundedBuffer
 {
     int *items;
     int capacity;
-    int head;       // next slot to take from
-    int tail;       // next slot to put into
-    int count;      // how many items are currently stored
-    bool closed;    // set once all producers are done
+    int head;
+    int tail;
+    int count;
+    bool closed;
 
     pthread_mutex_t mutex;
-    pthread_cond_t notFull;     // producers wait here while the buffer is full
-    pthread_cond_t notEmpty;    // consumers wait here while the buffer is empty
+    pthread_cond_t notFull;
+    pthread_cond_t notEmpty;
 };
 
 // globally shared buffer, re-initialised for every run
 BoundedBuffer buffer;
-
-// every pthread call returns 0 on success, otherwise we stop right away
-void check( int returnCode, const char *what )
-{
-    if ( returnCode != 0 )
-    {
-        cerr << what << " failed with code " << returnCode << endl;
-        exit( 1 );
-    }
-}
 
 void bufferInit( BoundedBuffer *b, int capacity )
 {
