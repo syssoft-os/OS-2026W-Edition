@@ -1,0 +1,92 @@
+Messung 1: Mutex (1) gegen Spinlock (2), N = 1000000
+Variante 1, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.1205 s, CPU-Zeit = 0.3365 s
+Variante 1, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.1114 s, CPU-Zeit = 0.3048 s
+Variante 1, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.1042 s, CPU-Zeit = 0.3024 s
+Variante 2, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.3933 s, CPU-Zeit = 1.4730 s
+Variante 2, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.4335 s, CPU-Zeit = 1.6739 s
+Variante 2, 4 Threads: counter = 4000000, erwartet = 4000000, Zeit = 0.3680 s, CPU-Zeit = 1.3806 s
+Variante 1, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 0.2414 s, CPU-Zeit = 1.5058 s
+Variante 1, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 0.2416 s, CPU-Zeit = 1.5907 s
+Variante 1, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 0.2434 s, CPU-Zeit = 1.5889 s
+Variante 2, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 2.2423 s, CPU-Zeit = 15.2760 s
+Variante 2, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 2.3377 s, CPU-Zeit = 18.0930 s
+Variante 2, 8 Threads: counter = 8000000, erwartet = 8000000, Zeit = 2.3589 s, CPU-Zeit = 18.3782 s
+Variante 1, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 0.5285 s, CPU-Zeit = 3.8076 s
+Variante 1, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 0.4528 s, CPU-Zeit = 3.1945 s
+Variante 1, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 0.6388 s, CPU-Zeit = 5.0247 s
+Variante 2, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 9.6306 s, CPU-Zeit = 68.4050 s
+Variante 2, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 9.6671 s, CPU-Zeit = 66.0203 s
+Variante 2, 16 Threads: counter = 16000000, erwartet = 16000000, Zeit = 9.5557 s, CPU-Zeit = 64.1980 s
+Messung 2: blockierende Barriere (1) gegen Spin Barrier (2)
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0275 s, parallel = 0.0201 s, CPU-Zeit parallel = 0.0403 s 
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0182 s, parallel = 0.0112 s, CPU-Zeit parallel = 0.0278 s 
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0150 s, parallel = 0.0171 s, CPU-Zeit parallel = 0.0226 s 
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0046 s, CPU-Zeit parallel = 0.0181 s 
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0045 s, CPU-Zeit parallel = 0.0178 s 
+ungleich 0, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0047 s, CPU-Zeit parallel = 0.0184 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0367 s, CPU-Zeit parallel = 0.1050 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0354 s, CPU-Zeit parallel = 0.1005 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0366 s, CPU-Zeit parallel = 0.1055 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0097 s, CPU-Zeit parallel = 0.0765 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0144 s, CPU-Zeit parallel = 0.1086 s 
+ungleich 0, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0146 s, parallel = 0.0098 s, CPU-Zeit parallel = 0.0767 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0559 s, CPU-Zeit parallel = 0.2248 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0145 s, parallel = 0.0534 s, CPU-Zeit parallel = 0.2059 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0146 s, parallel = 0.0517 s, CPU-Zeit parallel = 0.1915 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0146 s, parallel = 11.5043 s, CPU-Zeit parallel = 85.7514 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 13.2849 s, CPU-Zeit parallel = 103.0836 s 
+ungleich 0, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 13.1155 s, CPU-Zeit parallel = 102.1945 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1924 s, parallel = 0.0595 s, CPU-Zeit parallel = 0.2231 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1921 s, parallel = 0.0594 s, CPU-Zeit parallel = 0.2225 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1918 s, parallel = 0.0592 s, CPU-Zeit parallel = 0.2225 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1917 s, parallel = 0.0557 s, CPU-Zeit parallel = 0.2222 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1916 s, parallel = 0.0558 s, CPU-Zeit parallel = 0.2228 s 
+ungleich 0, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1919 s, parallel = 0.0557 s, CPU-Zeit parallel = 0.2224 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1921 s, parallel = 0.0584 s, CPU-Zeit parallel = 0.2883 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1919 s, parallel = 0.0583 s, CPU-Zeit parallel = 0.2872 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1918 s, parallel = 0.0585 s, CPU-Zeit parallel = 0.2843 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1918 s, parallel = 0.1443 s, CPU-Zeit parallel = 1.0942 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1916 s, parallel = 0.1216 s, CPU-Zeit parallel = 0.9393 s 
+ungleich 0, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1917 s, parallel = 0.1235 s, CPU-Zeit parallel = 0.9524 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1917 s, parallel = 0.0540 s, CPU-Zeit parallel = 0.3583 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1913 s, parallel = 0.0543 s, CPU-Zeit parallel = 0.3593 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1915 s, parallel = 0.0539 s, CPU-Zeit parallel = 0.3641 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1915 s, parallel = 2.7125 s, CPU-Zeit parallel = 21.2358 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1915 s, parallel = 2.6692 s, CPU-Zeit parallel = 20.8284 s 
+ungleich 0, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1925 s, parallel = 2.8734 s, CPU-Zeit parallel = 22.2604 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0238 s, CPU-Zeit parallel = 0.0355 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0237 s, CPU-Zeit parallel = 0.0356 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0239 s, CPU-Zeit parallel = 0.0353 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0163 s, CPU-Zeit parallel = 0.0651 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0163 s, CPU-Zeit parallel = 0.0651 s 
+ungleich 1, Gitter+Iterationen 100 500, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0163 s, CPU-Zeit parallel = 0.0651 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0354 s, CPU-Zeit parallel = 0.0951 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0355 s, CPU-Zeit parallel = 0.0944 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0327 s, CPU-Zeit parallel = 0.0759 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0090 s, CPU-Zeit parallel = 0.0711 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0091 s, CPU-Zeit parallel = 0.0720 s 
+ungleich 1, Gitter+Iterationen 100 500, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0093 s, CPU-Zeit parallel = 0.0738 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0492 s, CPU-Zeit parallel = 0.1588 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0486 s, CPU-Zeit parallel = 0.1633 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 0.0514 s, CPU-Zeit parallel = 0.1797 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0147 s, parallel = 13.0620 s, CPU-Zeit parallel = 102.4337 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0163 s, parallel = 12.8772 s, CPU-Zeit parallel = 100.9954 s 
+ungleich 1, Gitter+Iterationen 100 500, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.0172 s, parallel = 12.7662 s, CPU-Zeit parallel = 99.4423 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2151 s, parallel = 0.2197 s, CPU-Zeit parallel = 0.3870 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1929 s, parallel = 0.2188 s, CPU-Zeit parallel = 0.3852 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2006 s, parallel = 0.2163 s, CPU-Zeit parallel = 0.3818 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2005 s, parallel = 0.2432 s, CPU-Zeit parallel = 0.9713 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1942 s, parallel = 0.2445 s, CPU-Zeit parallel = 0.9765 s 
+ungleich 1, Gitter+Iterationen 800 100, 4 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1960 s, parallel = 0.2477 s, CPU-Zeit parallel = 0.9891 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2057 s, parallel = 0.1124 s, CPU-Zeit parallel = 0.3987 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1930 s, parallel = 0.1124 s, CPU-Zeit parallel = 0.3984 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1986 s, parallel = 0.1128 s, CPU-Zeit parallel = 0.4002 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1950 s, parallel = 0.2124 s, CPU-Zeit parallel = 1.6344 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1949 s, parallel = 0.2335 s, CPU-Zeit parallel = 1.8009 s 
+ungleich 1, Gitter+Iterationen 800 100, 8 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1993 s, parallel = 0.2241 s, CPU-Zeit parallel = 1.7084 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1926 s, parallel = 0.0790 s, CPU-Zeit parallel = 0.4199 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2030 s, parallel = 0.0792 s, CPU-Zeit parallel = 0.4142 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 1: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1977 s, parallel = 0.0763 s, CPU-Zeit parallel = 0.4083 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1934 s, parallel = 2.7549 s, CPU-Zeit parallel = 21.6097 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.1953 s, parallel = 2.7439 s, CPU-Zeit parallel = 21.4575 s 
+ungleich 1, Gitter+Iterationen 800 100, 16 Threads, Variante 2: Zellen ausserhalb der Toleranz = 0 sequenziell = 0.2098 s, parallel = 2.7834 s, CPU-Zeit parallel = 21.7893 s 
