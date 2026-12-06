@@ -1,0 +1,4 @@
+Variante | Ergebnis (4 Threads, N = 1000000) | TSan-Warnungen (N = 100000) | Exit-Code
+1 | Variante 1 ungeschuetzt (Data Race): 2762658 Erhoehungen verloren | 2 | 66
+2 | Ergebnis korrekt, keine Erhoehung verloren | 0 | 0
+3 | Ergebnis korrekt, keine Erhoehung verloren | 0 | 0
