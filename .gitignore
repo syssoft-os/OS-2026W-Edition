@@ -1,0 +1,15 @@
+# Compiled programs
+out/
+
+# Object files
+*.o
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+.dev/
+
+# Operating system files
+.DS_Store

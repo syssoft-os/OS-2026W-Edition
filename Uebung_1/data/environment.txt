@@ -1,0 +1,18 @@
+date:      2026-12-05T19:34:40
+os:        Darwin 25.6.0
+compiler:  Apple clang version 21.0.0 (clang-2100.3.34.2)
+flags:     -std=c++20 -Wall -Wextra -pthread
+  counter    -O0
+  buffer     -O2
+  transfers  -O2
+  barrier    -O2
+  spin       -O2
+runs:      5 per parameter set
+timeout:   120 s per run
+nproc:     8
+cpu:
+  machdep.cpu.brand_string: Apple M1
+  hw.physicalcpu: 8
+  hw.logicalcpu: 8
+  hw.perflevel0.physicalcpu: 4
+  hw.perflevel1.physicalcpu: 4
