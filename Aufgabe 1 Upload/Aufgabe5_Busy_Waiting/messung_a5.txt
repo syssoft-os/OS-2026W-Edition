@@ -1,0 +1,33 @@
+Zaehler: Sperre | Threads | Laufzeit Median | Min | Max | CPU-Zeit Median
+mutex | 4 | 0.082493 | 0.081536 | 0.083024 | 0.287615
+mutex | 16 | 0.331870 | 0.313102 | 0.351805 | 4.890888
+mutex | 32 | 0.625837 | 0.618595 | 0.648201 | 9.832168
+spin | 4 | 0.324408 | 0.319787 | 0.329380 | 1.282491
+spin | 16 | 3.483354 | 3.471651 | 3.507729 | 54.272532
+spin | 32 | 13.491116 | 13.183109 | 13.623219 | 214.659929
+
+Gitter: Last | Barriere | Threads | Laufzeit Median | Min | Max | CPU-Zeit Median
+kurz-gleich | blockierend | 4 | 0.087527 | 0.084363 | 0.091230 | 0.114195
+kurz-gleich | blockierend | 16 | 0.442755 | 0.428067 | 0.449439 | 0.845919
+kurz-gleich | blockierend | 32 | 0.875397 | 0.861144 | 0.994817 | 1.844696
+kurz-gleich | spin | 4 | 0.001556 | 0.001485 | 0.001649 | 0.002325
+kurz-gleich | spin | 16 | 0.016035 | 0.003686 | 0.066235 | 0.204159
+kurz-gleich | spin | 32 | 15.406317 | 13.343358 | 21.447644 | 246.335979
+kurz-ungleich | blockierend | 4 | 0.100484 | 0.095954 | 0.102761 | 0.128125
+kurz-ungleich | blockierend | 16 | 0.481309 | 0.467284 | 0.497865 | 0.907616
+kurz-ungleich | blockierend | 32 | 0.963066 | 0.953689 | 1.009128 | 1.974583
+kurz-ungleich | spin | 4 | 0.001981 | 0.001597 | 0.002608 | 0.002693
+kurz-ungleich | spin | 16 | 0.053958 | 0.006878 | 0.081299 | 0.814647
+kurz-ungleich | spin | 32 | 10.110718 | 9.631069 | 23.460744 | 161.708035
+lang-gleich | blockierend | 4 | 0.050236 | 0.045436 | 0.052743 | 0.135937
+lang-gleich | blockierend | 16 | 0.101519 | 0.101121 | 0.102420 | 0.308951
+lang-gleich | blockierend | 32 | 0.187760 | 0.187443 | 0.189328 | 0.509832
+lang-gleich | spin | 4 | 0.031181 | 0.029936 | 0.039550 | 0.123800
+lang-gleich | spin | 16 | 0.022226 | 0.020020 | 0.024541 | 0.329247
+lang-gleich | spin | 32 | 5.495282 | 4.329206 | 8.023353 | 87.869748
+lang-ungleich | blockierend | 4 | 0.084507 | 0.083250 | 0.088796 | 0.161266
+lang-ungleich | blockierend | 16 | 0.164498 | 0.153487 | 0.188121 | 0.390134
+lang-ungleich | blockierend | 32 | 0.249413 | 0.242157 | 0.279193 | 0.639776
+lang-ungleich | spin | 4 | 0.066215 | 0.060645 | 0.105185 | 0.262965
+lang-ungleich | spin | 16 | 1.559460 | 1.352196 | 2.413063 | 24.913849
+lang-ungleich | spin | 32 | 7.910296 | 7.342243 | 9.507677 | 126.489189

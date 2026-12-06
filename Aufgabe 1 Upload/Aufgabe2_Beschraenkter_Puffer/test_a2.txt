@@ -1,0 +1,17 @@
+Produzenten | Konsumenten | Kapazitaet | korrekte Laeufe
+1 | 1 | 1 | 20/20
+4 | 1 | 1 | 20/20
+1 | 4 | 1 | 20/20
+4 | 4 | 1 | 20/20
+8 | 3 | 2 | 20/20
+3 | 8 | 16 | 20/20
+16 | 16 | 4 | 20/20
+
+ThreadSanitizer: Aufruf | Warnungen | Exit-Code
+./aufgabe2_tsan 1 1 1 1000 | 0 | 0
+./aufgabe2_tsan 4 1 1 1000 | 0 | 0
+./aufgabe2_tsan 1 4 1 1000 | 0 | 0
+./aufgabe2_tsan 4 4 1 1000 | 0 | 0
+./aufgabe2_tsan 8 3 2 1000 | 0 | 0
+./aufgabe2_tsan 3 8 16 1000 | 0 | 0
+./aufgabe2_tsan 16 16 4 1000 | 0 | 0

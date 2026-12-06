@@ -1,0 +1,30 @@
+Zaehler: Sperre | Threads | Ergebnis
+mutex | 1 | Ergebnis korrekt
+mutex | 4 | Ergebnis korrekt
+mutex | 16 | Ergebnis korrekt
+mutex | 32 | Ergebnis korrekt
+spin | 1 | Ergebnis korrekt
+spin | 4 | Ergebnis korrekt
+spin | 16 | Ergebnis korrekt
+spin | 32 | Ergebnis korrekt
+
+Spin Barrier: Threads | Runden | Verzoegerung | Ergebnis
+8 | 20000 | 0 us | Ergebnis: Barriere korrekt
+8 | 1000 | 20 us | Ergebnis: Barriere korrekt
+1 | 100000 | 0 us | Ergebnis: Barriere korrekt
+32 | 500 | 0 us | Ergebnis: Barriere korrekt
+
+Gitter mit Spin Barrier: Threads | n | Iterationen | ungleich | Ergebnis
+4 | 64 | 100 | 0 | Ergebnis: korrekt (Toleranz 1e-9)
+16 | 10 | 100 | 0 | Ergebnis: korrekt (Toleranz 1e-9)
+7 | 100 | 333 | 1 | Ergebnis: korrekt (Toleranz 1e-9)
+16 | 256 | 50 | 1 | Ergebnis: korrekt (Toleranz 1e-9)
+
+ThreadSanitizer: Aufruf | Warnungen | Exit-Code
+./aufgabe5_zaehler_tsan mutex 4 10000 | 0 | 0
+./aufgabe5_zaehler_tsan spin 4 10000 | 0 | 0
+./aufgabe5_gitter_tsan test spin 4 1000 0 | 0 | 0
+./aufgabe5_gitter_tsan test spin 4 200 20 | 0 | 0
+./aufgabe5_gitter_tsan gitter spin 4 64 100 0 | 0 | 0
+./aufgabe5_gitter_tsan gitter spin 4 64 100 1 | 0 | 0
+./aufgabe5_gitter_tsan gitter spin 8 6 100 0 | 0 | 0

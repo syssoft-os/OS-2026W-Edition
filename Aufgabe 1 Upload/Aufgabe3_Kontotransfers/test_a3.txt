@@ -1,0 +1,17 @@
+Threads | Konten | Invarianten erfuellt | erfolgreiche Ueberweisungen (Min - Max)
+2 | 2 | 10/10 | 189660 - 190108
+4 | 2 | 10/10 | 379690 - 380215
+4 | 4 | 10/10 | 370074 - 370988
+8 | 16 | 10/10 | 727857 - 730463
+16 | 100 | 10/10 | 1447579 - 1451151
+
+Modus 2 (4 Threads, 2 Konten):
+Deadlocks: 5 von 5 Laeufen
+
+ThreadSanitizer: Aufruf | Warnungen | Exit-Code
+./aufgabe3_tsan 1 2 2 10000 | 0 | 0
+./aufgabe3_tsan 1 4 2 10000 | 0 | 0
+./aufgabe3_tsan 1 4 4 10000 | 0 | 0
+./aufgabe3_tsan 1 8 16 10000 | 0 | 0
+./aufgabe3_tsan 1 16 100 10000 | 0 | 0
+./aufgabe3_tsan 2 2 2 100 | lock-order-inversion
