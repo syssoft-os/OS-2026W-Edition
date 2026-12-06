@@ -1,0 +1,17 @@
+
+===== Test: Ausgangskonfiguration (10 Threads, 100 Runden, Pause bis 5000 us) =====
+Prüfung OK: 100 Runden abgeschlossen, kein Thread zu früh
+
+===== Test: viele kurze Runden (10 Threads, 10000 Runden, Pause bis 0 us) =====
+Prüfung OK: 10000 Runden abgeschlossen, kein Thread zu früh
+
+===== Test: viele kurze Runden, viele Threads (100 Threads, 1000 Runden, Pause bis 0 us) =====
+Prüfung OK: 1000 Runden abgeschlossen, kein Thread zu früh
+
+===== Test: ungleich schnelle Teilnehmer (10 Threads, 100 Runden, Pause bis 5000 us, Thread 0 langsam) =====
+Prüfung OK: 100 Runden abgeschlossen, kein Thread zu früh
+
+===== Test: ein einzelner Teilnehmer (1 Threads, 1000 Runden, Pause bis 0 us) =====
+Prüfung OK: 1000 Runden abgeschlossen, kein Thread zu früh
+
+===== 5 von 5 Tests bestanden =====

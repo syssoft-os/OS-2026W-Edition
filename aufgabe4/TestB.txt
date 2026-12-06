@@ -1,0 +1,65 @@
+parallele lösung:
+ 100.00  100.00  100.00  100.00  100.00  100.00 
+   0.00   45.45   59.47   59.47   45.45    0.00 
+   0.00   22.35   32.95   32.95   22.35    0.00 
+   0.00   10.98   17.05   17.05   10.98    0.00 
+   0.00    4.55    7.20    7.20    4.55    0.00 
+   0.00    0.00    0.00    0.00    0.00    0.00 
+
+sequentielle lösung:
+ 100.00  100.00  100.00  100.00  100.00  100.00 
+   0.00   45.45   59.47   59.47   45.45    0.00 
+   0.00   22.35   32.95   32.95   22.35    0.00 
+   0.00   10.98   17.05   17.05   10.98    0.00 
+   0.00    4.55    7.20    7.20    4.55    0.00 
+   0.00    0.00    0.00    0.00    0.00    0.00 
+
+Gitter 6x6, 10 Threads, 100000 Iterationen
+sequenziell: 0.0082 s
+parallel:    5.4006 s
+Speedup:     0.001518
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 100x100, 1 Threads, 10000 Iterationen
+sequenziell: 0.4737 s
+parallel:    0.4767 s
+Speedup:     0.9939
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 100x100, 4 Threads, 10000 Iterationen
+sequenziell: 0.4730 s
+parallel:    0.3005 s
+Speedup:     1.574
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 100x100, 8 Threads, 10000 Iterationen
+sequenziell: 0.4837 s
+parallel:    0.5827 s
+Speedup:     0.8301
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 1000x1000, 1 Threads, 200 Iterationen
+sequenziell: 0.9619 s
+parallel:    1.2444 s
+Speedup:     0.773
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 1000x1000, 4 Threads, 200 Iterationen
+sequenziell: 0.9698 s
+parallel:    0.2545 s
+Speedup:     3.811
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+
+Gitter 1000x1000, 8 Threads, 200 Iterationen
+sequenziell: 0.9879 s
+parallel:    0.2333 s
+Speedup:     4.234
+Maximale Abweichung: 0 (Toleranz 1e-09)
+Vergleich OK
+

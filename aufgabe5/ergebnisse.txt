@@ -1,0 +1,55 @@
+Variante 1: ungeschützt
+Threads: 1, N: 1000 -> Ergebnis: 1000, erwartet: 1000, Zeit: 0.000083 s
+Threads: 1, N: 10000 -> Ergebnis: 10000, erwartet: 10000, Zeit: 0.000086 s
+Threads: 1, N: 100000 -> Ergebnis: 100000, erwartet: 100000, Zeit: 0.000419 s
+Threads: 2, N: 1000 -> Ergebnis: 2000, erwartet: 2000, Zeit: 0.000076 s
+Threads: 2, N: 10000 -> Ergebnis: 13676, erwartet: 20000, Zeit: 0.000124 s
+Threads: 2, N: 100000 -> Ergebnis: 104593, erwartet: 200000, Zeit: 0.000634 s
+Threads: 4, N: 1000 -> Ergebnis: 4000, erwartet: 4000, Zeit: 0.000100 s
+Threads: 4, N: 10000 -> Ergebnis: 18573, erwartet: 40000, Zeit: 0.000159 s
+Threads: 4, N: 100000 -> Ergebnis: 109489, erwartet: 400000, Zeit: 0.001066 s
+Threads: 8, N: 1000 -> Ergebnis: 7843, erwartet: 8000, Zeit: 0.000108 s
+Threads: 8, N: 10000 -> Ergebnis: 25279, erwartet: 80000, Zeit: 0.000187 s
+Threads: 8, N: 100000 -> Ergebnis: 184966, erwartet: 800000, Zeit: 0.001228 s
+
+Variante 2: Mutex
+Threads: 1, N: 1000 -> Ergebnis: 1000, erwartet: 1000, Zeit: 0.000045 s
+Threads: 1, N: 10000 -> Ergebnis: 10000, erwartet: 10000, Zeit: 0.000197 s
+Threads: 1, N: 100000 -> Ergebnis: 100000, erwartet: 100000, Zeit: 0.002698 s
+Threads: 2, N: 1000 -> Ergebnis: 2000, erwartet: 2000, Zeit: 0.000124 s
+Threads: 2, N: 10000 -> Ergebnis: 20000, erwartet: 20000, Zeit: 0.000934 s
+Threads: 2, N: 100000 -> Ergebnis: 200000, erwartet: 200000, Zeit: 0.008331 s
+Threads: 4, N: 1000 -> Ergebnis: 4000, erwartet: 4000, Zeit: 0.000316 s
+Threads: 4, N: 10000 -> Ergebnis: 40000, erwartet: 40000, Zeit: 0.002598 s
+Threads: 4, N: 100000 -> Ergebnis: 400000, erwartet: 400000, Zeit: 0.023226 s
+Threads: 8, N: 1000 -> Ergebnis: 8000, erwartet: 8000, Zeit: 0.000521 s
+Threads: 8, N: 10000 -> Ergebnis: 80000, erwartet: 80000, Zeit: 0.003642 s
+Threads: 8, N: 100000 -> Ergebnis: 800000, erwartet: 800000, Zeit: 0.032844 s
+
+Variante 3: lokaler Zähler
+Threads: 1, N: 1000 -> Ergebnis: 1000, erwartet: 1000, Zeit: 0.000036 s
+Threads: 1, N: 10000 -> Ergebnis: 10000, erwartet: 10000, Zeit: 0.000041 s
+Threads: 1, N: 100000 -> Ergebnis: 100000, erwartet: 100000, Zeit: 0.000185 s
+Threads: 2, N: 1000 -> Ergebnis: 2000, erwartet: 2000, Zeit: 0.000036 s
+Threads: 2, N: 10000 -> Ergebnis: 20000, erwartet: 20000, Zeit: 0.000049 s
+Threads: 2, N: 100000 -> Ergebnis: 200000, erwartet: 200000, Zeit: 0.000194 s
+Threads: 4, N: 1000 -> Ergebnis: 4000, erwartet: 4000, Zeit: 0.000052 s
+Threads: 4, N: 10000 -> Ergebnis: 40000, erwartet: 40000, Zeit: 0.000072 s
+Threads: 4, N: 100000 -> Ergebnis: 400000, erwartet: 400000, Zeit: 0.000202 s
+Threads: 8, N: 1000 -> Ergebnis: 8000, erwartet: 8000, Zeit: 0.000092 s
+Threads: 8, N: 10000 -> Ergebnis: 80000, erwartet: 80000, Zeit: 0.000109 s
+Threads: 8, N: 100000 -> Ergebnis: 800000, erwartet: 800000, Zeit: 0.000356 s
+
+Variante 4: Spinlock
+Threads: 1, N: 1000 -> Ergebnis: 1000, erwartet: 1000, Zeit: 0.000040 s, OK
+Threads: 1, N: 10000 -> Ergebnis: 10000, erwartet: 10000, Zeit: 0.000152 s, OK
+Threads: 1, N: 100000 -> Ergebnis: 100000, erwartet: 100000, Zeit: 0.001342 s, OK
+Threads: 2, N: 1000 -> Ergebnis: 2000, erwartet: 2000, Zeit: 0.000122 s, OK
+Threads: 2, N: 10000 -> Ergebnis: 20000, erwartet: 20000, Zeit: 0.000766 s, OK
+Threads: 2, N: 100000 -> Ergebnis: 200000, erwartet: 200000, Zeit: 0.010234 s, OK
+Threads: 4, N: 1000 -> Ergebnis: 4000, erwartet: 4000, Zeit: 0.000321 s, OK
+Threads: 4, N: 10000 -> Ergebnis: 40000, erwartet: 40000, Zeit: 0.002838 s, OK
+Threads: 4, N: 100000 -> Ergebnis: 400000, erwartet: 400000, Zeit: 0.034186 s, OK
+Threads: 8, N: 1000 -> Ergebnis: 8000, erwartet: 8000, Zeit: 0.001858 s, OK
+Threads: 8, N: 10000 -> Ergebnis: 80000, erwartet: 80000, Zeit: 0.022941 s, OK
+Threads: 8, N: 100000 -> Ergebnis: 800000, erwartet: 800000, Zeit: 0.257257 s, OK
