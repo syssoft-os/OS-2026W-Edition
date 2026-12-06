@@ -1,0 +1,5 @@
+build/
+*.o
+
+# LaTeX-Zwischendateien (main.pdf zur Abgabe bewusst einchecken)
+report/
