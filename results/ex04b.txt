@@ -1,0 +1,2552 @@
+
+=========== 4B: Parallele Gitterberechnung ===========
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.10 ms (CPU 2.09 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.13 ms (CPU 2.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.11 ms (CPU 2.09 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.04 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.13 ms (CPU 2.12 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.08 ms (CPU 2.07 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.09 ms (CPU 2.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.16 ms (CPU 2.15 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.10 ms (CPU 2.09 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.06 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.05 ms | Streuung 0.11 ms | CPU-Median 2.04 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (blockierend) Threads=1
+[TimeMeasurement]   10 Läufe | Median 2.07 ms | Streuung 0.11 ms | CPU-Median 2.07 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.99
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.04 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.26 ms (CPU 2.22 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.36 ms (CPU 2.12 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.09 ms (CPU 2.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.08 ms (CPU 2.07 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.08 ms (CPU 2.07 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.06 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.05 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.03 ms | Streuung 0.24 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (Spin Barrier) Threads=1
+[TimeMeasurement]   10 Läufe | Median 2.06 ms | Streuung 0.31 ms | CPU-Median 2.06 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.98
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.09 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.47 ms (CPU 3.51 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.95 ms (CPU 3.97 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.87 ms (CPU 3.57 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.91 ms (CPU 3.98 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.97 ms (CPU 4.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.96 ms (CPU 4.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.54 ms (CPU 3.47 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.94 ms (CPU 4.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.65 ms (CPU 3.36 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.95 ms (CPU 3.98 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.04 ms | Streuung 0.07 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (blockierend) Threads=2
+[TimeMeasurement]   10 Läufe | Median 2.94 ms | Streuung 0.93 ms | CPU-Median 3.98 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.69
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.01 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.28 ms (CPU 2.54 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.25 ms (CPU 2.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.25 ms (CPU 2.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.26 ms (CPU 2.50 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.20 ms (CPU 2.32 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.28 ms (CPU 2.51 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 2.44 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 2.44 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 2.44 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 2.43 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.02 ms | Streuung 0.02 ms | CPU-Median 2.01 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (Spin Barrier) Threads=2
+[TimeMeasurement]   10 Läufe | Median 1.24 ms | Streuung 0.09 ms | CPU-Median 2.46 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.63
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.04 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.03 ms (CPU 7.11 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.15 ms (CPU 7.47 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.96 ms (CPU 7.10 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.04 ms (CPU 7.38 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.07 ms (CPU 7.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.19 ms (CPU 7.78 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.94 ms (CPU 7.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.86 ms (CPU 6.90 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 2.86 ms (CPU 6.84 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.01 ms (CPU 7.09 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.04 ms | Streuung 0.05 ms | CPU-Median 2.03 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (blockierend) Threads=4
+[TimeMeasurement]   10 Läufe | Median 3.02 ms | Streuung 0.33 ms | CPU-Median 7.10 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.68
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.08 ms (CPU 10.05 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.91 ms (CPU 3.53 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.89 ms (CPU 3.46 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.89 ms (CPU 3.46 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.89 ms (CPU 3.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.90 ms (CPU 3.49 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.91 ms (CPU 3.47 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.90 ms (CPU 3.52 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.90 ms (CPU 3.52 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 0.88 ms (CPU 3.44 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.03 ms | Streuung 0.05 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (Spin Barrier) Threads=4
+[TimeMeasurement]   10 Läufe | Median 0.90 ms | Streuung 2.20 ms | CPU-Median 3.48 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 2.25
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.12 ms (CPU 2.11 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 4.22 ms (CPU 17.39 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 4.07 ms (CPU 16.96 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 3.96 ms (CPU 17.45 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 6.77 ms (CPU 19.88 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 4.50 ms (CPU 18.26 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 4.17 ms (CPU 17.77 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 6.27 ms (CPU 19.53 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 6.43 ms (CPU 19.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 5.84 ms (CPU 19.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 4.25 ms (CPU 18.19 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.03 ms | Streuung 0.10 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (blockierend) Threads=8
+[TimeMeasurement]   10 Läufe | Median 4.37 ms | Streuung 2.81 ms | CPU-Median 18.23 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.46
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.32 ms (CPU 2.30 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.24 ms (CPU 8.79 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.15 ms (CPU 8.46 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.15 ms (CPU 8.55 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.16 ms (CPU 8.58 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.14 ms (CPU 8.49 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.40 ms (CPU 10.14 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.07 ms (CPU 7.85 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.19 ms (CPU 8.85 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 9.17 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1.15 ms (CPU 8.54 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.03 ms | Streuung 0.30 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (Spin Barrier) Threads=8
+[TimeMeasurement]   10 Läufe | Median 1.15 ms | Streuung 0.33 ms | CPU-Median 8.57 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.75
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.03 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.04 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.17 ms (CPU 2.16 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.01 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 14.60 ms (CPU 63.37 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 14.17 ms (CPU 61.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 15.21 ms (CPU 61.12 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.21 ms (CPU 61.26 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.33 ms (CPU 60.48 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.36 ms (CPU 61.34 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.30 ms (CPU 60.90 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.68 ms (CPU 61.22 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 14.23 ms (CPU 61.07 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (blockierend) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.22 ms (CPU 61.08 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.04 ms | Streuung 0.16 ms | CPU-Median 2.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (blockierend) Threads=16
+[TimeMeasurement]   10 Läufe | Median 14.20 ms | Streuung 3.47 ms | CPU-Median 61.10 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.14
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 2.05 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 2.12 ms (CPU 2.09 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 2.22 ms (CPU 2.19 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 2.07 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 2.02 ms (CPU 2.01 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 2.13 ms (CPU 2.08 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 2.04 ms (CPU 2.02 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 2.11 ms (CPU 2.10 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 2.06 ms (CPU 2.03 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1543.70 ms (CPU 17599.58 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1392.06 ms (CPU 16334.42 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1307.52 ms (CPU 15432.15 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1236.57 ms (CPU 14583.82 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1324.74 ms (CPU 15687.10 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1322.76 ms (CPU 15620.18 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1375.10 ms (CPU 16241.45 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1295.05 ms (CPU 15295.81 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1509.68 ms (CPU 17809.29 ms)
+
+[TimeMeasurement] Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1382.90 ms (CPU 16260.05 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 2.07 ms | Streuung 0.20 ms | CPU-Median 2.03 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 130x130 It=200 parallel (Spin Barrier) Threads=16
+[TimeMeasurement]   10 Läufe | Median 1349.92 ms | Streuung 307.13 ms | CPU-Median 15964.28 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.00
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.23 ms (CPU 31.09 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.21 ms (CPU 31.08 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.53 ms (CPU 31.28 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.35 ms (CPU 31.21 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.34 ms (CPU 31.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 32.11 ms (CPU 31.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.12 ms (CPU 30.99 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.26 ms (CPU 31.13 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.33 ms (CPU 31.19 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.19 ms (CPU 31.05 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.27 ms (CPU 32.05 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 31.79 ms (CPU 31.68 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 31.79 ms (CPU 31.65 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 31.88 ms (CPU 31.67 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.07 ms (CPU 31.83 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.24 ms (CPU 32.04 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 31.88 ms (CPU 31.67 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.90 ms (CPU 32.70 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.19 ms (CPU 32.00 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.25 ms (CPU 33.04 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.30 ms | Streuung 0.99 ms | CPU-Median 31.16 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (blockierend) Threads=1
+[TimeMeasurement]   10 Läufe | Median 32.13 ms | Streuung 1.45 ms | CPU-Median 31.92 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.97
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.60 ms (CPU 31.37 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.21 ms (CPU 31.00 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.57 ms (CPU 31.33 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.22 ms (CPU 31.02 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.23 ms (CPU 31.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.18 ms (CPU 31.00 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.28 ms (CPU 31.04 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.23 ms (CPU 31.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.20 ms (CPU 31.02 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.19 ms (CPU 31.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.55 ms (CPU 32.33 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.18 ms (CPU 31.99 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.23 ms (CPU 32.00 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.24 ms (CPU 32.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.27 ms (CPU 32.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.19 ms (CPU 32.04 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.44 ms (CPU 32.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.17 ms (CPU 31.93 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.58 ms (CPU 32.44 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 31.85 ms (CPU 31.71 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.22 ms | Streuung 0.42 ms | CPU-Median 31.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (Spin Barrier) Threads=1
+[TimeMeasurement]   10 Läufe | Median 32.23 ms | Streuung 0.74 ms | CPU-Median 32.01 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.97
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.11 ms (CPU 30.92 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.07 ms (CPU 30.90 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.33 ms (CPU 31.18 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.04 ms (CPU 30.89 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.13 ms (CPU 30.94 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.14 ms (CPU 30.91 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.23 ms (CPU 31.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.13 ms (CPU 30.92 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.17 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.14 ms (CPU 30.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.66 ms (CPU 34.46 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.24 ms (CPU 33.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.07 ms (CPU 33.87 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.96 ms (CPU 33.59 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 20.90 ms (CPU 39.62 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.93 ms (CPU 33.33 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.97 ms (CPU 35.31 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.43 ms (CPU 33.78 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.12 ms (CPU 33.78 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 20.10 ms (CPU 34.96 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.14 ms | Streuung 0.29 ms | CPU-Median 30.93 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (blockierend) Threads=2
+[TimeMeasurement]   10 Läufe | Median 18.33 ms | Streuung 2.97 ms | CPU-Median 33.91 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.70
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.29 ms (CPU 31.13 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 32.98 ms (CPU 32.78 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.16 ms (CPU 31.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.11 ms (CPU 30.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 32.30 ms (CPU 31.87 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.69 ms (CPU 31.13 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 32.22 ms (CPU 31.80 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 32.29 ms (CPU 31.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.34 ms (CPU 31.10 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 32.13 ms (CPU 31.93 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.30 ms (CPU 34.05 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 20.31 ms (CPU 40.25 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.64 ms (CPU 34.49 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.85 ms (CPU 33.32 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.01 ms (CPU 33.65 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 19.23 ms (CPU 35.64 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.55 ms (CPU 32.70 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.74 ms (CPU 33.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.60 ms (CPU 32.82 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.74 ms (CPU 33.09 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.91 ms | Streuung 1.88 ms | CPU-Median 31.47 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (Spin Barrier) Threads=2
+[TimeMeasurement]   10 Läufe | Median 16.93 ms | Streuung 3.77 ms | CPU-Median 33.49 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.88
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.31 ms (CPU 31.04 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.20 ms (CPU 30.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.41 ms (CPU 31.13 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.32 ms (CPU 31.07 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.41 ms (CPU 31.11 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.16 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.13 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.16 ms (CPU 31.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.04 ms (CPU 30.92 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.10 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 18.25 ms (CPU 55.70 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 11.70 ms (CPU 39.76 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 10.96 ms (CPU 37.60 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 16.56 ms (CPU 49.42 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 10.97 ms (CPU 38.15 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 10.68 ms (CPU 37.15 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 10.80 ms (CPU 37.88 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 17.21 ms (CPU 51.80 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.95 ms (CPU 43.62 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.71 ms (CPU 41.09 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.18 ms | Streuung 0.37 ms | CPU-Median 31.00 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (blockierend) Threads=4
+[TimeMeasurement]   10 Läufe | Median 12.21 ms | Streuung 7.56 ms | CPU-Median 40.43 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 2.55
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.36 ms (CPU 31.22 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.09 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.33 ms (CPU 31.19 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.85 ms (CPU 31.66 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.28 ms (CPU 31.05 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 32.32 ms (CPU 32.13 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 33.26 ms (CPU 33.07 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 33.58 ms (CPU 33.37 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 32.80 ms (CPU 32.64 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.98 ms (CPU 31.82 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 14.87 ms (CPU 58.78 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.19 ms (CPU 35.99 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 8.86 ms (CPU 34.93 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.16 ms (CPU 36.17 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 10.23 ms (CPU 40.36 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.86 ms (CPU 38.94 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.52 ms (CPU 36.93 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 8.95 ms (CPU 35.45 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 15.81 ms (CPU 62.09 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 8.80 ms (CPU 34.81 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.91 ms | Streuung 2.50 ms | CPU-Median 31.74 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (Spin Barrier) Threads=4
+[TimeMeasurement]   10 Läufe | Median 9.35 ms | Streuung 7.01 ms | CPU-Median 36.55 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 3.41
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 32.62 ms (CPU 32.27 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 32.31 ms (CPU 32.02 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 32.59 ms (CPU 32.19 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 32.77 ms (CPU 32.32 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.47 ms (CPU 31.22 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.24 ms (CPU 31.06 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.26 ms (CPU 31.07 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.27 ms (CPU 31.11 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.24 ms (CPU 31.06 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.26 ms (CPU 31.07 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.03 ms (CPU 67.65 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.51 ms (CPU 67.06 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 11.95 ms (CPU 64.76 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.09 ms (CPU 63.10 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.14 ms (CPU 65.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 21.18 ms (CPU 75.28 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.55 ms (CPU 68.84 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 14.43 ms (CPU 70.48 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 13.12 ms (CPU 70.98 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 12.78 ms (CPU 67.15 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.37 ms | Streuung 1.53 ms | CPU-Median 31.16 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (blockierend) Threads=8
+[TimeMeasurement]   10 Läufe | Median 12.64 ms | Streuung 9.22 ms | CPU-Median 67.40 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 2.48
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.57 ms (CPU 31.34 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.27 ms (CPU 31.04 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.48 ms (CPU 31.14 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 32.18 ms (CPU 31.74 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.30 ms (CPU 31.15 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.24 ms (CPU 31.05 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.14 ms (CPU 30.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.07 ms (CPU 30.92 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.31 ms (CPU 30.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.07 ms (CPU 30.91 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.35 ms (CPU 73.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.28 ms (CPU 73.19 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.28 ms (CPU 72.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.35 ms (CPU 73.63 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.36 ms (CPU 73.79 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.32 ms (CPU 73.36 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.93 ms (CPU 77.61 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.25 ms (CPU 72.90 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.36 ms (CPU 73.71 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 9.33 ms (CPU 73.37 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.28 ms | Streuung 1.11 ms | CPU-Median 31.05 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (Spin Barrier) Threads=8
+[TimeMeasurement]   10 Läufe | Median 9.34 ms | Streuung 0.68 ms | CPU-Median 73.37 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 3.35
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.76 ms (CPU 31.07 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 31.54 ms (CPU 31.02 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.33 ms (CPU 31.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.08 ms (CPU 30.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.32 ms (CPU 31.15 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.07 ms (CPU 30.94 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.11 ms (CPU 30.96 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.28 ms (CPU 31.01 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.09 ms (CPU 30.91 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.60 ms (CPU 31.36 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 29.26 ms (CPU 137.85 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 24.92 ms (CPU 121.38 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 23.41 ms (CPU 118.03 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 23.29 ms (CPU 118.29 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 23.81 ms (CPU 119.25 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 23.71 ms (CPU 118.51 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 27.72 ms (CPU 117.74 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 27.20 ms (CPU 104.43 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 22.33 ms (CPU 118.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (blockierend) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 21.97 ms (CPU 118.78 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.30 ms | Streuung 0.69 ms | CPU-Median 31.02 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (blockierend) Threads=16
+[TimeMeasurement]   10 Läufe | Median 23.76 ms | Streuung 7.29 ms | CPU-Median 118.40 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.32
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 31.46 ms (CPU 31.20 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 32.35 ms (CPU 31.67 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 31.99 ms (CPU 31.19 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 31.62 ms (CPU 31.14 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 31.40 ms (CPU 31.25 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 31.49 ms (CPU 31.33 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 31.06 ms (CPU 30.93 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 31.08 ms (CPU 30.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 31.14 ms (CPU 31.00 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 31.13 ms (CPU 30.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1361.55 ms (CPU 16085.67 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1424.52 ms (CPU 16718.23 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1292.51 ms (CPU 15298.02 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1412.47 ms (CPU 16336.79 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1300.96 ms (CPU 15334.97 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1287.70 ms (CPU 15182.08 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1421.43 ms (CPU 16545.43 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1480.57 ms (CPU 17365.95 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1384.07 ms (CPU 16310.63 ms)
+
+[TimeMeasurement] Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1381.67 ms (CPU 16107.45 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 31.43 ms | Streuung 1.29 ms | CPU-Median 31.17 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 514x514 It=200 parallel (Spin Barrier) Threads=16
+[TimeMeasurement]   10 Läufe | Median 1382.87 ms | Streuung 192.86 ms | CPU-Median 16209.04 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.02
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 138.98 ms (CPU 137.87 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 139.13 ms (CPU 138.04 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 136.92 ms (CPU 135.90 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 140.94 ms (CPU 139.42 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 152.58 ms (CPU 143.97 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 144.99 ms (CPU 141.56 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 139.61 ms (CPU 137.57 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 147.09 ms (CPU 145.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 136.13 ms (CPU 135.04 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 140.48 ms (CPU 139.32 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 152.68 ms (CPU 150.36 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 170.65 ms (CPU 165.27 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 153.42 ms (CPU 150.65 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 139.02 ms (CPU 137.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 142.26 ms (CPU 138.80 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 143.04 ms (CPU 141.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 150.11 ms (CPU 148.43 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 148.54 ms (CPU 147.12 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 143.85 ms (CPU 141.61 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 138.92 ms (CPU 137.68 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 140.04 ms | Streuung 16.45 ms | CPU-Median 138.68 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (blockierend) Threads=1
+[TimeMeasurement]   10 Läufe | Median 146.20 ms | Streuung 31.72 ms | CPU-Median 144.45 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.96
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 141.39 ms (CPU 139.82 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 144.06 ms (CPU 142.74 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 138.70 ms (CPU 137.44 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 162.92 ms (CPU 159.18 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 146.05 ms (CPU 144.43 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 159.06 ms (CPU 157.43 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 168.78 ms (CPU 167.11 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 139.85 ms (CPU 138.57 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 139.52 ms (CPU 138.24 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 142.10 ms (CPU 140.80 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 145.98 ms (CPU 143.40 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 142.32 ms (CPU 140.78 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 145.89 ms (CPU 142.01 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 160.16 ms (CPU 156.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 165.75 ms (CPU 160.52 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 146.97 ms (CPU 144.35 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 147.82 ms (CPU 144.78 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 163.23 ms (CPU 160.98 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 153.39 ms (CPU 150.31 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 145.24 ms (CPU 143.89 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 143.08 ms | Streuung 30.08 ms | CPU-Median 141.77 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=1
+[TimeMeasurement]   10 Läufe | Median 147.40 ms | Streuung 23.43 ms | CPU-Median 144.56 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.97
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 141.09 ms (CPU 139.52 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 141.76 ms (CPU 140.20 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 143.10 ms (CPU 141.44 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 139.17 ms (CPU 137.95 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 137.45 ms (CPU 136.20 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 142.41 ms (CPU 141.16 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 146.43 ms (CPU 145.15 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 142.36 ms (CPU 141.13 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 141.70 ms (CPU 140.45 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 143.85 ms (CPU 142.55 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 78.90 ms (CPU 150.07 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 99.84 ms (CPU 184.10 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 94.51 ms (CPU 178.82 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 88.14 ms (CPU 170.68 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 89.67 ms (CPU 169.80 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 82.98 ms (CPU 158.81 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 82.10 ms (CPU 154.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 74.07 ms (CPU 142.67 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 72.02 ms (CPU 138.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 72.66 ms (CPU 139.70 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 142.06 ms | Streuung 8.98 ms | CPU-Median 140.79 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (blockierend) Threads=2
+[TimeMeasurement]   10 Läufe | Median 82.54 ms | Streuung 27.82 ms | CPU-Median 156.79 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.72
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 148.91 ms (CPU 145.99 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 142.71 ms (CPU 141.29 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 141.17 ms (CPU 139.67 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 145.96 ms (CPU 144.07 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 142.39 ms (CPU 141.11 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 137.85 ms (CPU 136.65 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 137.51 ms (CPU 136.28 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 139.25 ms (CPU 138.00 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 138.69 ms (CPU 137.34 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 144.72 ms (CPU 143.26 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 78.15 ms (CPU 154.21 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 72.69 ms (CPU 143.90 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 72.88 ms (CPU 144.47 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 71.33 ms (CPU 141.34 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 82.34 ms (CPU 159.21 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 71.36 ms (CPU 141.11 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 78.59 ms (CPU 153.02 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 93.98 ms (CPU 182.81 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 76.81 ms (CPU 151.91 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 70.83 ms (CPU 140.35 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 141.78 ms | Streuung 11.41 ms | CPU-Median 140.39 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=2
+[TimeMeasurement]   10 Läufe | Median 74.85 ms | Streuung 23.15 ms | CPU-Median 148.19 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 1.89
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 148.27 ms (CPU 146.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 139.42 ms (CPU 137.93 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 143.49 ms (CPU 142.08 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 138.48 ms (CPU 137.29 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 141.77 ms (CPU 140.51 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 141.64 ms (CPU 140.41 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 146.20 ms (CPU 144.88 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 146.00 ms (CPU 144.74 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 139.56 ms (CPU 138.32 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 141.86 ms (CPU 140.56 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 60.93 ms (CPU 206.06 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.12 ms (CPU 135.33 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 35.66 ms (CPU 133.04 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 51.36 ms (CPU 159.19 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 50.79 ms (CPU 160.88 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 36.84 ms (CPU 135.73 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 53.12 ms (CPU 172.36 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 38.65 ms (CPU 140.00 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 49.75 ms (CPU 155.36 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 52.21 ms (CPU 162.95 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 141.81 ms | Streuung 9.79 ms | CPU-Median 140.53 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (blockierend) Threads=4
+[TimeMeasurement]   10 Läufe | Median 50.27 ms | Streuung 25.27 ms | CPU-Median 157.28 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 2.82
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 142.88 ms (CPU 139.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 141.44 ms (CPU 138.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 138.37 ms (CPU 136.86 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 136.63 ms (CPU 135.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 147.46 ms (CPU 145.90 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 149.54 ms (CPU 147.25 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 149.02 ms (CPU 146.64 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 141.41 ms (CPU 139.94 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 154.27 ms (CPU 152.56 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 138.88 ms (CPU 137.66 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 38.45 ms (CPU 152.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.93 ms (CPU 134.45 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.03 ms (CPU 131.37 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.08 ms (CPU 131.59 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.81 ms (CPU 134.15 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.22 ms (CPU 131.91 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.92 ms (CPU 130.87 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.77 ms (CPU 133.51 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.59 ms (CPU 136.41 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.20 ms (CPU 135.02 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 142.16 ms | Streuung 17.64 ms | CPU-Median 139.71 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=4
+[TimeMeasurement]   10 Läufe | Median 33.79 ms | Streuung 5.53 ms | CPU-Median 133.83 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 4.21
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 140.32 ms (CPU 138.68 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 147.10 ms (CPU 143.75 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 145.32 ms (CPU 143.36 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 141.01 ms (CPU 139.33 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 136.65 ms (CPU 135.32 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 148.35 ms (CPU 145.95 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 150.77 ms (CPU 148.19 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 152.96 ms (CPU 150.30 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 145.00 ms (CPU 142.54 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 153.83 ms (CPU 151.55 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 38.37 ms (CPU 209.96 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 40.73 ms (CPU 224.75 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 38.98 ms (CPU 222.54 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.38 ms (CPU 206.95 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.42 ms (CPU 210.55 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.18 ms (CPU 205.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.71 ms (CPU 208.88 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.88 ms (CPU 206.88 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.80 ms (CPU 219.74 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 37.67 ms (CPU 209.05 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 146.21 ms | Streuung 17.18 ms | CPU-Median 143.55 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (blockierend) Threads=8
+[TimeMeasurement]   10 Läufe | Median 37.76 ms | Streuung 3.55 ms | CPU-Median 209.50 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 3.87
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 144.11 ms (CPU 141.97 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 140.99 ms (CPU 139.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 140.71 ms (CPU 139.44 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 142.83 ms (CPU 139.70 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 150.37 ms (CPU 148.29 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 149.13 ms (CPU 147.99 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 137.12 ms (CPU 135.96 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 140.39 ms (CPU 139.13 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 137.08 ms (CPU 135.92 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 147.62 ms (CPU 146.35 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.15 ms (CPU 268.05 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.99 ms (CPU 275.68 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.61 ms (CPU 265.71 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.78 ms (CPU 267.75 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.33 ms (CPU 271.47 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 32.77 ms (CPU 259.73 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 33.88 ms (CPU 268.37 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.39 ms (CPU 272.00 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.56 ms (CPU 272.99 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 34.19 ms (CPU 270.53 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 141.91 ms | Streuung 13.29 ms | CPU-Median 139.74 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=8
+[TimeMeasurement]   10 Läufe | Median 34.17 ms | Streuung 2.22 ms | CPU-Median 269.45 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 4.15
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 141.42 ms (CPU 139.81 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 136.80 ms (CPU 135.62 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 142.58 ms (CPU 141.39 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 136.40 ms (CPU 135.15 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 149.37 ms (CPU 147.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 145.71 ms (CPU 144.37 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 135.36 ms (CPU 134.20 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 139.58 ms (CPU 138.33 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 136.47 ms (CPU 135.24 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 138.95 ms (CPU 137.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 65.17 ms (CPU 367.27 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 58.13 ms (CPU 328.89 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 52.34 ms (CPU 303.85 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 51.46 ms (CPU 302.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 50.27 ms (CPU 301.86 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 57.55 ms (CPU 301.84 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 54.21 ms (CPU 306.56 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 51.46 ms (CPU 306.24 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 59.82 ms (CPU 308.70 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (blockierend) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 54.08 ms (CPU 310.90 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 139.26 ms | Streuung 14.01 ms | CPU-Median 138.05 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (blockierend) Threads=16
+[TimeMeasurement]   10 Läufe | Median 54.15 ms | Streuung 14.90 ms | CPU-Median 306.40 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 2.57
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 1
+[TimeMeasurement] Dauer: 137.89 ms (CPU 136.32 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 2
+[TimeMeasurement] Dauer: 138.04 ms (CPU 136.40 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 3
+[TimeMeasurement] Dauer: 141.55 ms (CPU 138.85 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 4
+[TimeMeasurement] Dauer: 138.42 ms (CPU 136.34 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 5
+[TimeMeasurement] Dauer: 136.06 ms (CPU 134.57 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 6
+[TimeMeasurement] Dauer: 136.30 ms (CPU 134.78 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 7
+[TimeMeasurement] Dauer: 136.67 ms (CPU 135.48 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 8
+[TimeMeasurement] Dauer: 135.92 ms (CPU 134.77 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 9
+[TimeMeasurement] Dauer: 136.74 ms (CPU 135.54 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 sequenziell Lauf 10
+[TimeMeasurement] Dauer: 136.30 ms (CPU 135.12 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 1
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1298.84 ms (CPU 15399.52 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 2
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1557.59 ms (CPU 18270.18 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 3
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1205.05 ms (CPU 14221.25 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 4
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1330.55 ms (CPU 15600.58 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 5
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1395.50 ms (CPU 16414.94 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 6
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1322.31 ms (CPU 15616.73 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 7
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1275.55 ms (CPU 14813.08 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 8
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1389.06 ms (CPU 16358.47 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 9
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1276.44 ms (CPU 14948.26 ms)
+
+[TimeMeasurement] Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16 Lauf 10
+Max. Abweichung zur Referenz: 0.0e+00 (erlaubt: 1.0e-12)
+[TimeMeasurement] Dauer: 1508.50 ms (CPU 17795.40 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 sequenziell
+[TimeMeasurement]   10 Läufe | Median 136.70 ms | Streuung 5.63 ms | CPU-Median 135.51 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Gitter 1026x1026 It=200 parallel (Spin Barrier) Threads=16
+[TimeMeasurement]   10 Läufe | Median 1326.43 ms | Streuung 352.54 ms | CPU-Median 15608.66 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+Speedup 0.10

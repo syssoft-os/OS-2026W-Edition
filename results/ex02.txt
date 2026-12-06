@@ -1,0 +1,378 @@
+
+=========== 2: Beschränkter Puffer ===========
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 14.33 ms (CPU 15.21 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.18 ms (CPU 15.60 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.04 ms (CPU 15.60 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.09 ms (CPU 14.58 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.10 ms (CPU 15.03 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.59 ms (CPU 15.83 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.96 ms (CPU 15.90 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.28 ms (CPU 15.62 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.60 ms (CPU 16.35 ms)
+
+[TimeMeasurement] P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.44 ms (CPU 16.00 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=1 K=1 Kapazität=1 Elemente=2000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 15.23 ms | Streuung 1.63 ms | CPU-Median 15.61 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 58.52 ms (CPU 62.76 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 54.99 ms (CPU 55.76 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 59.81 ms (CPU 60.50 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 62.07 ms (CPU 65.30 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 58.14 ms (CPU 59.46 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 60.48 ms (CPU 56.04 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 62.57 ms (CPU 60.69 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 62.66 ms (CPU 60.70 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 60.13 ms (CPU 59.03 ms)
+
+[TimeMeasurement] P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 8000 (erwartet: 8000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 58.22 ms (CPU 57.43 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=4 K=1 Kapazität=1 Elemente=8000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 59.97 ms | Streuung 7.66 ms | CPU-Median 59.98 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 14.16 ms (CPU 15.02 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.58 ms (CPU 15.77 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 13.82 ms (CPU 14.68 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 13.97 ms (CPU 14.44 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 13.94 ms (CPU 14.61 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 14.00 ms (CPU 14.55 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 15.82 ms (CPU 15.35 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 17.50 ms (CPU 17.50 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 20.70 ms (CPU 16.93 ms)
+
+[TimeMeasurement] P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 2000 (erwartet: 2000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 14.78 ms (CPU 15.08 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=1 K=4 Kapazität=1 Elemente=2000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 14.47 ms | Streuung 6.88 ms | CPU-Median 15.05 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 47.49 ms (CPU 265.26 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 44.95 ms (CPU 258.57 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 46.01 ms (CPU 256.19 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.63 ms (CPU 261.56 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.65 ms (CPU 259.16 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.59 ms (CPU 257.08 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.38 ms (CPU 256.28 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.13 ms (CPU 258.78 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 43.20 ms (CPU 261.13 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 42.87 ms (CPU 260.71 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=10 K=10 Kapazität=4 Elemente=20000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 43.61 ms | Streuung 4.62 ms | CPU-Median 258.97 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 30.77 ms (CPU 187.51 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.62 ms (CPU 186.84 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.59 ms (CPU 185.16 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 31.34 ms (CPU 187.36 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 30.65 ms (CPU 183.86 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.38 ms (CPU 191.32 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.45 ms (CPU 189.29 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.52 ms (CPU 190.67 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.98 ms (CPU 184.17 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 29.09 ms (CPU 184.04 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=10 K=10 Kapazität=8 Elemente=20000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 29.61 ms | Streuung 2.25 ms | CPU-Median 187.10 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 1
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.86 ms (CPU 64.68 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 2
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.67 ms (CPU 65.02 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 3
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.49 ms (CPU 66.43 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 4
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.93 ms (CPU 67.15 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 5
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 8.41 ms (CPU 70.39 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 6
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 8.92 ms (CPU 64.65 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 7
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.69 ms (CPU 64.42 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 8
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 8.73 ms (CPU 66.05 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 9
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.56 ms (CPU 65.67 ms)
+
+[TimeMeasurement] P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0 Lauf 10
+Entnommen: 20000 (erwartet: 20000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 7.91 ms (CPU 61.32 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=10 K=10 Kapazität=100 Elemente=20000 Delay(P/K)=0/0
+[TimeMeasurement]   10 Läufe | Median 7.89 ms | Streuung 1.43 ms | CPU-Median 65.35 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 1
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.77 ms (CPU 44.67 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 2
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.36 ms (CPU 43.76 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 3
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.25 ms (CPU 43.91 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 4
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.52 ms (CPU 44.19 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 5
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.64 ms (CPU 41.46 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 6
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.13 ms (CPU 42.77 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 7
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.47 ms (CPU 40.74 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 8
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.87 ms (CPU 42.29 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 9
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.21 ms (CPU 41.26 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0 Lauf 10
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.76 ms (CPU 43.93 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=50/0
+[TimeMeasurement]   10 Läufe | Median 34.82 ms | Streuung 1.56 ms | CPU-Median 43.26 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 1
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.08 ms (CPU 43.20 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 2
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.74 ms (CPU 44.06 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 3
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.39 ms (CPU 44.62 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 4
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 35.26 ms (CPU 45.08 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 5
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.58 ms (CPU 42.23 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 6
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.15 ms (CPU 41.69 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 7
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.23 ms (CPU 42.20 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 8
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.03 ms (CPU 42.53 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 9
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.61 ms (CPU 43.49 ms)
+
+[TimeMeasurement] P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50 Lauf 10
+Entnommen: 6000 (erwartet: 6000), fehlend: 0, mehrfach: 0, ungültig: 0, abgelehnt: 0, nach close put/take: false/false (erwartet: false/false)
+[TimeMeasurement] Dauer: 34.63 ms (CPU 43.43 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: P=3 K=3 Kapazität=2 Elemente=6000 Delay(P/K)=0/50
+[TimeMeasurement]   10 Läufe | Median 34.62 ms | Streuung 1.36 ms | CPU-Median 43.32 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+

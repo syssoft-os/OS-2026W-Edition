@@ -1,0 +1,31 @@
+Machine:
+  Type: Desktop System: Micro-Star product: MS-7B89 v: 1.0
+    serial: <superuser required>
+  Mobo: Micro-Star model: B450M MORTAR MAX (MS-7B89) v: 1.0
+    serial: <superuser required> Firmware: UEFI vendor: American Megatrends LLC.
+    v: 2.M0 date: 08/22/2024
+Memory:
+  System RAM: total: 16 GiB available: 15.53 GiB used: 11.67 GiB (75.1%)
+  Array-1: capacity: 128 GiB slots: 4 modules: 2 EC: None
+  Device-1: Channel-A DIMM 0 type: no module installed
+  Device-2: Channel-A DIMM 1 type: DDR4 size: 8 GiB speed: 3200 MT/s
+  Device-3: Channel-B DIMM 0 type: no module installed
+  Device-4: Channel-B DIMM 1 type: DDR4 size: 8 GiB speed: 3200 MT/s
+CPU:
+  Info: 6-core model: AMD Ryzen 5 3600 bits: 64 type: MT MCP cache: L2: 3 MiB
+  Speed (MHz): avg: 4199 min/max: 651/4910 cores: 1: 4199 2: 4199 3: 4199
+    4: 4199 5: 4199 6: 4199 7: 4199 8: 4199 9: 4199 10: 4199 11: 4199 12: 4199
+Graphics:
+  Device-1: Advanced Micro Devices [AMD/ATI] Navi 23 [Radeon RX 6600/6600
+    XT/6600M] driver: amdgpu v: kernel
+  Display: wayland server: X.org v: 1.21.1.25 with: Xwayland v: 24.1.14
+    compositor: kwin_wayland driver: X: loaded: N/A unloaded: nvidia gpu: amdgpu
+    resolution: 1: 1920x1080~60Hz 2: 1920x1200~60Hz 3: 3840x2160
+  API: EGL v: 1.5 drivers: radeonsi,swrast
+    platforms: gbm,wayland,x11,surfaceless,device
+  API: OpenGL v: 4.6 vendor: amd mesa v: 26.2.6-arch1.1 renderer: AMD
+    Radeon RX 6600 (radeonsi navi23 ACO DRM 3.64 7.2.14-arch1-1)
+  API: Vulkan v: 1.4.363 drivers: radv surfaces: N/A
+  Info: Tools: api: clinfo, eglinfo, glxinfo, vulkaninfo
+    de: kscreen-console,kscreen-doctor wl: wayland-info
+    x11: xdpyinfo, xprop, xrandr

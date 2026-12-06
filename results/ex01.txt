@@ -1,0 +1,1694 @@
+
+=========== 1: Gemeinsamer Zähler ===========
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 1
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.14 ms (CPU 0.27 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 2
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.13 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 3
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.12 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 4
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.13 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 5
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 6
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 7
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 8
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 9
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.13 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=100 Lauf 10
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.13 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=5 N=100
+[TimeMeasurement]   10 Läufe | Median 0.09 ms | Streuung 0.06 ms | CPU-Median 0.13 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 1
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.17 ms (CPU 0.27 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 2
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.11 ms (CPU 0.17 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 3
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.16 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 4
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.16 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 5
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.13 ms (CPU 0.20 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 6
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.17 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 7
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.11 ms (CPU 0.18 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 8
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.12 ms (CPU 0.19 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 9
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.12 ms (CPU 0.18 ms)
+
+[TimeMeasurement] mutex Threads=5 N=100 Lauf 10
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.17 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=5 N=100
+[TimeMeasurement]   10 Läufe | Median 0.11 ms | Streuung 0.07 ms | CPU-Median 0.18 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 1
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.15 ms (CPU 0.27 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 2
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.16 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 3
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 4
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.16 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 5
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 6
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 7
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.12 ms (CPU 0.17 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 8
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 9
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=100 Lauf 10
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=5 N=100
+[TimeMeasurement]   10 Läufe | Median 0.09 ms | Streuung 0.06 ms | CPU-Median 0.15 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 1
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.13 ms (CPU 0.23 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 2
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 3
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 4
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.15 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 5
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.13 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 6
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 7
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 8
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 9
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=100 Lauf 10
+Endstand: 500 (erwartet: 500)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=5 N=100
+[TimeMeasurement]   10 Läufe | Median 0.08 ms | Streuung 0.05 ms | CPU-Median 0.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 1
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.13 ms (CPU 0.24 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 2
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.12 ms (CPU 0.18 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 3
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.15 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 4
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 5
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.13 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 6
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 7
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.14 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 8
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.13 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 9
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=10000 Lauf 10
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.18 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=5 N=10000
+[TimeMeasurement]   10 Läufe | Median 0.09 ms | Streuung 0.05 ms | CPU-Median 0.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 1
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.17 ms (CPU 7.87 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 2
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.14 ms (CPU 8.42 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 3
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.29 ms (CPU 9.12 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 4
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.26 ms (CPU 9.12 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 5
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 1.85 ms (CPU 6.82 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 6
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 1.92 ms (CPU 7.50 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 7
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.24 ms (CPU 9.00 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 8
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.37 ms (CPU 9.53 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 9
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.01 ms (CPU 7.86 ms)
+
+[TimeMeasurement] mutex Threads=5 N=10000 Lauf 10
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.22 ms (CPU 8.86 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=5 N=10000
+[TimeMeasurement]   10 Läufe | Median 2.20 ms | Streuung 0.52 ms | CPU-Median 8.64 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 1
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.09 ms (CPU 9.37 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 2
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 1.87 ms (CPU 7.49 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 3
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.32 ms (CPU 9.57 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 4
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.13 ms (CPU 8.69 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 5
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.56 ms (CPU 9.91 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 6
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.08 ms (CPU 7.80 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 7
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.51 ms (CPU 9.58 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 8
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 1.76 ms (CPU 7.27 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 9
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 2.00 ms (CPU 8.75 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=10000 Lauf 10
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 1.73 ms (CPU 7.35 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=5 N=10000
+[TimeMeasurement]   10 Läufe | Median 2.08 ms | Streuung 0.83 ms | CPU-Median 8.72 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 1
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.13 ms (CPU 0.23 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 2
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 3
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 4
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.08 ms (CPU 0.13 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 5
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 6
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 7
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.17 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 8
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.16 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 9
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=10000 Lauf 10
+Endstand: 50000 (erwartet: 50000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=5 N=10000
+[TimeMeasurement]   10 Läufe | Median 0.09 ms | Streuung 0.05 ms | CPU-Median 0.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 1
+Endstand: 1442461 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 11.94 ms (CPU 56.67 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 2
+Endstand: 1210568 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.61 ms (CPU 41.79 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 3
+Endstand: 1170444 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.87 ms (CPU 43.10 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 4
+Endstand: 1183670 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.97 ms (CPU 43.83 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 5
+Endstand: 1207572 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.97 ms (CPU 43.76 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 6
+Endstand: 1373613 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.66 ms (CPU 42.01 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 7
+Endstand: 1319189 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.95 ms (CPU 43.63 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 8
+Endstand: 1042532 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.95 ms (CPU 43.62 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 9
+Endstand: 1428911 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 10.85 ms (CPU 42.93 ms)
+
+[TimeMeasurement] unprotected Threads=5 N=1000000 Lauf 10
+Endstand: 1255723 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 11.02 ms (CPU 41.79 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=5 N=1000000
+[TimeMeasurement]   10 Läufe | Median 10.95 ms | Streuung 1.33 ms | CPU-Median 43.36 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 1
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 172.60 ms (CPU 739.48 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 2
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 177.27 ms (CPU 756.96 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 3
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 181.73 ms (CPU 798.48 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 4
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 165.64 ms (CPU 709.49 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 5
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 158.11 ms (CPU 693.71 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 6
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 158.34 ms (CPU 699.88 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 7
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 158.48 ms (CPU 688.56 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 8
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 156.99 ms (CPU 678.68 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 9
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 149.68 ms (CPU 629.62 ms)
+
+[TimeMeasurement] mutex Threads=5 N=1000000 Lauf 10
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 140.10 ms (CPU 600.94 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=5 N=1000000
+[TimeMeasurement]   10 Läufe | Median 158.41 ms | Streuung 41.63 ms | CPU-Median 696.79 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 1
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 366.69 ms (CPU 1711.17 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 2
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 359.00 ms (CPU 1672.89 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 3
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 352.60 ms (CPU 1676.72 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 4
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 349.03 ms (CPU 1666.84 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 5
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 348.18 ms (CPU 1629.73 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 6
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 357.17 ms (CPU 1675.46 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 7
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 338.02 ms (CPU 1540.49 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 8
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 364.21 ms (CPU 1753.45 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 9
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 364.79 ms (CPU 1713.86 ms)
+
+[TimeMeasurement] spinlock Threads=5 N=1000000 Lauf 10
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 345.67 ms (CPU 1607.89 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=5 N=1000000
+[TimeMeasurement]   10 Läufe | Median 354.89 ms | Streuung 28.67 ms | CPU-Median 1674.18 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 1
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.16 ms (CPU 0.27 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 2
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 3
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 4
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 5
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 6
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 7
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 8
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 9
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.14 ms)
+
+[TimeMeasurement] local Threads=5 N=1000000 Lauf 10
+Endstand: 5000000 (erwartet: 5000000)
+[TimeMeasurement] Dauer: 0.09 ms (CPU 0.15 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=5 N=1000000
+[TimeMeasurement]   10 Läufe | Median 0.09 ms | Streuung 0.07 ms | CPU-Median 0.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 1
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.57 ms (CPU 0.99 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 2
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.57 ms (CPU 0.94 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 3
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.55 ms (CPU 0.92 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 4
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.85 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 5
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.87 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 6
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.84 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 7
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.84 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 8
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.86 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 9
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.88 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=100 Lauf 10
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.86 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=25 N=100
+[TimeMeasurement]   10 Läufe | Median 0.52 ms | Streuung 0.08 ms | CPU-Median 0.86 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 1
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.59 ms (CPU 1.03 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 2
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.58 ms (CPU 0.96 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 3
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.49 ms (CPU 0.86 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 4
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.88 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 5
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.87 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 6
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.86 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 7
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.90 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 8
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.59 ms (CPU 0.98 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 9
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.89 ms)
+
+[TimeMeasurement] mutex Threads=25 N=100 Lauf 10
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.88 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=25 N=100
+[TimeMeasurement]   10 Läufe | Median 0.51 ms | Streuung 0.10 ms | CPU-Median 0.88 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 1
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.56 ms (CPU 0.99 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 2
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.71 ms (CPU 0.96 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 3
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.89 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 4
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.63 ms (CPU 0.96 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 5
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.86 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 6
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.88 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 7
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.88 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 8
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.55 ms (CPU 0.95 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 9
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.88 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=100 Lauf 10
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.89 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=25 N=100
+[TimeMeasurement]   10 Läufe | Median 0.52 ms | Streuung 0.21 ms | CPU-Median 0.89 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 1
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.63 ms (CPU 1.01 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 2
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.87 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 3
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.87 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 4
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.57 ms (CPU 0.98 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 5
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.54 ms (CPU 0.92 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 6
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.60 ms (CPU 1.05 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 7
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.54 ms (CPU 0.94 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 8
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.86 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 9
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.56 ms (CPU 0.92 ms)
+
+[TimeMeasurement] local Threads=25 N=100 Lauf 10
+Endstand: 2500 (erwartet: 2500)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.85 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=25 N=100
+[TimeMeasurement]   10 Läufe | Median 0.54 ms | Streuung 0.12 ms | CPU-Median 0.92 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 1
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.74 ms (CPU 1.06 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 2
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.53 ms (CPU 0.94 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 3
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.53 ms (CPU 0.93 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 4
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.90 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 5
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.56 ms (CPU 0.93 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 6
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.92 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 7
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.56 ms (CPU 1.05 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 8
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.61 ms (CPU 1.03 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 9
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.74 ms (CPU 1.24 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=10000 Lauf 10
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.75 ms (CPU 1.22 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=25 N=10000
+[TimeMeasurement]   10 Läufe | Median 0.56 ms | Streuung 0.25 ms | CPU-Median 0.99 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 1
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.59 ms (CPU 86.99 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 2
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.85 ms (CPU 95.22 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 3
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.58 ms (CPU 90.38 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 4
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.64 ms (CPU 92.26 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 5
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.53 ms (CPU 80.42 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 6
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.61 ms (CPU 82.79 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 7
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.75 ms (CPU 80.26 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 8
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.54 ms (CPU 83.44 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 9
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.58 ms (CPU 89.29 ms)
+
+[TimeMeasurement] mutex Threads=25 N=10000 Lauf 10
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 8.60 ms (CPU 92.86 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=25 N=10000
+[TimeMeasurement]   10 Läufe | Median 8.60 ms | Streuung 0.32 ms | CPU-Median 88.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 1
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 29.82 ms (CPU 329.28 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 2
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 39.46 ms (CPU 413.39 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 3
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 52.38 ms (CPU 558.85 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 4
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 40.65 ms (CPU 417.77 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 5
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 32.79 ms (CPU 368.37 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 6
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 30.18 ms (CPU 311.78 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 7
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 28.52 ms (CPU 305.96 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 8
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 29.18 ms (CPU 294.61 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 9
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 29.03 ms (CPU 309.07 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=10000 Lauf 10
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 28.41 ms (CPU 305.89 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=25 N=10000
+[TimeMeasurement]   10 Läufe | Median 30.00 ms | Streuung 23.97 ms | CPU-Median 320.53 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 1
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.55 ms (CPU 0.94 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 2
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.56 ms (CPU 0.91 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 3
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.52 ms (CPU 0.85 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 4
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.84 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 5
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.83 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 6
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.49 ms (CPU 0.83 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 7
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.84 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 8
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.85 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 9
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.83 ms)
+
+[TimeMeasurement] local Threads=25 N=10000 Lauf 10
+Endstand: 250000 (erwartet: 250000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.84 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=25 N=10000
+[TimeMeasurement]   10 Läufe | Median 0.50 ms | Streuung 0.08 ms | CPU-Median 0.84 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 1
+Endstand: 3336372 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 68.84 ms (CPU 761.30 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 2
+Endstand: 2969983 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 65.74 ms (CPU 706.73 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 3
+Endstand: 3136672 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 67.58 ms (CPU 746.49 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 4
+Endstand: 3314345 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 68.94 ms (CPU 768.34 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 5
+Endstand: 3033370 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 68.32 ms (CPU 776.65 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 6
+Endstand: 2930954 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 66.00 ms (CPU 682.92 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 7
+Endstand: 3029603 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 67.14 ms (CPU 758.10 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 8
+Endstand: 2672212 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 69.08 ms (CPU 715.33 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 9
+Endstand: 3269692 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 67.92 ms (CPU 766.86 ms)
+
+[TimeMeasurement] unprotected Threads=25 N=1000000 Lauf 10
+Endstand: 3102122 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 68.68 ms (CPU 750.83 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=25 N=1000000
+[TimeMeasurement]   10 Läufe | Median 68.12 ms | Streuung 3.34 ms | CPU-Median 754.46 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 1
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 833.80 ms (CPU 9499.39 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 2
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 834.18 ms (CPU 9457.08 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 3
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 832.03 ms (CPU 9496.87 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 4
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 830.93 ms (CPU 9482.88 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 5
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 831.78 ms (CPU 9446.70 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 6
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 831.02 ms (CPU 9523.16 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 7
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 832.27 ms (CPU 9332.88 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 8
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 828.07 ms (CPU 9413.11 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 9
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 831.00 ms (CPU 9424.16 ms)
+
+[TimeMeasurement] mutex Threads=25 N=1000000 Lauf 10
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 833.77 ms (CPU 9136.99 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=25 N=1000000
+[TimeMeasurement]   10 Läufe | Median 831.91 ms | Streuung 6.11 ms | CPU-Median 9451.89 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 1
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2655.10 ms (CPU 30906.55 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 2
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2573.20 ms (CPU 28376.10 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 3
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2728.36 ms (CPU 31269.75 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 4
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2520.28 ms (CPU 28824.78 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 5
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2726.36 ms (CPU 32057.43 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 6
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2631.07 ms (CPU 30473.25 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 7
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2582.96 ms (CPU 29722.39 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 8
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2488.70 ms (CPU 27697.32 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 9
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2554.29 ms (CPU 29011.51 ms)
+
+[TimeMeasurement] spinlock Threads=25 N=1000000 Lauf 10
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 2666.44 ms (CPU 30996.51 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=25 N=1000000
+[TimeMeasurement]   10 Läufe | Median 2607.01 ms | Streuung 239.66 ms | CPU-Median 30097.82 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 1
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.59 ms (CPU 1.02 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 2
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.85 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 3
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.50 ms (CPU 0.84 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 4
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.58 ms (CPU 0.92 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 5
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.85 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 6
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.86 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 7
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.85 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 8
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.84 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 9
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.49 ms (CPU 0.82 ms)
+
+[TimeMeasurement] local Threads=25 N=1000000 Lauf 10
+Endstand: 25000000 (erwartet: 25000000)
+[TimeMeasurement] Dauer: 0.51 ms (CPU 0.85 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=25 N=1000000
+[TimeMeasurement]   10 Läufe | Median 0.51 ms | Streuung 0.10 ms | CPU-Median 0.85 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 1
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.10 ms (CPU 1.83 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 2
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.03 ms (CPU 1.71 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 3
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.04 ms (CPU 1.73 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 4
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.07 ms (CPU 1.80 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 5
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.90 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 6
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.19 ms (CPU 1.96 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 7
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.91 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 8
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.59 ms (CPU 1.92 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 9
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.05 ms (CPU 1.76 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=100 Lauf 10
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.08 ms (CPU 1.80 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=50 N=100
+[TimeMeasurement]   10 Läufe | Median 1.09 ms | Streuung 0.56 ms | CPU-Median 1.82 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 1
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.14 ms (CPU 1.98 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 2
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.08 ms (CPU 1.84 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 3
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.08 ms (CPU 1.79 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 4
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.04 ms (CPU 1.79 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 5
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.05 ms (CPU 1.83 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 6
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.07 ms (CPU 1.68 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 7
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.12 ms (CPU 1.87 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 8
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.08 ms (CPU 1.83 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 9
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.03 ms (CPU 1.77 ms)
+
+[TimeMeasurement] mutex Threads=50 N=100 Lauf 10
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.04 ms (CPU 1.79 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=50 N=100
+[TimeMeasurement]   10 Läufe | Median 1.07 ms | Streuung 0.11 ms | CPU-Median 1.81 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 1
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.10 ms (CPU 1.89 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 2
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.03 ms (CPU 1.76 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 3
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.04 ms (CPU 1.77 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 4
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.79 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 5
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.95 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 6
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.04 ms (CPU 1.76 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 7
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.77 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 8
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.06 ms (CPU 1.80 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 9
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.28 ms (CPU 2.06 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=100 Lauf 10
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.11 ms (CPU 1.83 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=50 N=100
+[TimeMeasurement]   10 Läufe | Median 1.08 ms | Streuung 0.26 ms | CPU-Median 1.79 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 1
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.07 ms (CPU 1.83 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 2
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.01 ms (CPU 1.69 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 3
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.09 ms (CPU 1.82 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 4
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.01 ms (CPU 1.70 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 5
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 0.99 ms (CPU 1.70 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 6
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.19 ms (CPU 2.02 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 7
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 0.99 ms (CPU 1.67 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 8
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.10 ms (CPU 1.82 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 9
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.38 ms (CPU 2.16 ms)
+
+[TimeMeasurement] local Threads=50 N=100 Lauf 10
+Endstand: 5000 (erwartet: 5000)
+[TimeMeasurement] Dauer: 1.38 ms (CPU 2.18 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=50 N=100
+[TimeMeasurement]   10 Läufe | Median 1.08 ms | Streuung 0.40 ms | CPU-Median 1.82 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 1
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.23 ms (CPU 2.16 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 2
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.10 ms (CPU 1.99 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 3
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.09 ms (CPU 1.98 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 4
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.33 ms (CPU 2.07 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 5
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.10 ms (CPU 2.06 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 6
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.11 ms (CPU 2.01 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 7
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.11 ms (CPU 2.00 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 8
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.61 ms (CPU 2.13 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 9
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.51 ms (CPU 2.14 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=10000 Lauf 10
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.12 ms (CPU 2.02 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=50 N=10000
+[TimeMeasurement]   10 Läufe | Median 1.12 ms | Streuung 0.51 ms | CPU-Median 2.04 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 1
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.11 ms (CPU 181.37 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 2
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 16.60 ms (CPU 187.70 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 3
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.12 ms (CPU 194.39 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 4
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.02 ms (CPU 193.85 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 5
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 16.96 ms (CPU 193.31 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 6
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.08 ms (CPU 195.44 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 7
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 16.85 ms (CPU 191.65 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 8
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.08 ms (CPU 192.02 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 9
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 16.99 ms (CPU 194.31 ms)
+
+[TimeMeasurement] mutex Threads=50 N=10000 Lauf 10
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 17.09 ms (CPU 190.80 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=50 N=10000
+[TimeMeasurement]   10 Läufe | Median 17.05 ms | Streuung 0.52 ms | CPU-Median 192.66 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 1
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 71.23 ms (CPU 810.27 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 2
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 67.49 ms (CPU 761.07 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 3
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 78.53 ms (CPU 873.21 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 4
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 73.10 ms (CPU 828.60 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 5
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 70.74 ms (CPU 804.45 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 6
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 81.75 ms (CPU 942.71 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 7
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 63.96 ms (CPU 736.62 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 8
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 61.85 ms (CPU 714.93 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 9
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 71.88 ms (CPU 834.15 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=10000 Lauf 10
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 73.73 ms (CPU 809.49 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=50 N=10000
+[TimeMeasurement]   10 Läufe | Median 71.56 ms | Streuung 19.90 ms | CPU-Median 809.88 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 1
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.89 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 2
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.69 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 3
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.03 ms (CPU 1.69 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 4
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.70 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 5
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.03 ms (CPU 1.72 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 6
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.70 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 7
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.06 ms (CPU 1.74 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 8
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.08 ms (CPU 1.81 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 9
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.71 ms)
+
+[TimeMeasurement] local Threads=50 N=10000 Lauf 10
+Endstand: 500000 (erwartet: 500000)
+[TimeMeasurement] Dauer: 1.01 ms (CPU 1.69 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=50 N=10000
+[TimeMeasurement]   10 Läufe | Median 1.02 ms | Streuung 0.11 ms | CPU-Median 1.71 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 1
+Endstand: 6003528 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 143.17 ms (CPU 1627.94 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 2
+Endstand: 5861321 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 139.15 ms (CPU 1583.39 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 3
+Endstand: 5972122 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 140.36 ms (CPU 1620.08 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 4
+Endstand: 5921002 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 142.95 ms (CPU 1634.45 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 5
+Endstand: 5592432 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 142.36 ms (CPU 1671.55 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 6
+Endstand: 5746457 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 142.22 ms (CPU 1668.78 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 7
+Endstand: 5802522 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 141.18 ms (CPU 1660.84 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 8
+Endstand: 6286635 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 146.24 ms (CPU 1684.42 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 9
+Endstand: 5686798 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 140.56 ms (CPU 1627.69 ms)
+
+[TimeMeasurement] unprotected Threads=50 N=1000000 Lauf 10
+Endstand: 5945221 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 144.70 ms (CPU 1656.26 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: unprotected Threads=50 N=1000000
+[TimeMeasurement]   10 Läufe | Median 142.29 ms | Streuung 7.09 ms | CPU-Median 1645.36 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 1
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2313.59 ms (CPU 26145.19 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 2
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2320.25 ms (CPU 26125.22 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 3
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2317.03 ms (CPU 26024.39 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 4
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2315.49 ms (CPU 26256.19 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 5
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2309.76 ms (CPU 26295.73 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 6
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2319.34 ms (CPU 26012.26 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 7
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2323.44 ms (CPU 26198.12 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 8
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2313.01 ms (CPU 25749.82 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 9
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2314.45 ms (CPU 26082.87 ms)
+
+[TimeMeasurement] mutex Threads=50 N=1000000 Lauf 10
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 2315.66 ms (CPU 26592.98 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: mutex Threads=50 N=1000000
+[TimeMeasurement]   10 Läufe | Median 2315.57 ms | Streuung 13.68 ms | CPU-Median 26135.20 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 1
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 8605.57 ms (CPU 97283.74 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 2
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7703.36 ms (CPU 88835.53 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 3
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7899.27 ms (CPU 91591.82 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 4
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7490.50 ms (CPU 86513.50 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 5
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7670.74 ms (CPU 88853.79 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 6
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7983.58 ms (CPU 92763.32 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 7
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7295.71 ms (CPU 84951.88 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 8
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 8077.44 ms (CPU 92123.77 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 9
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 8032.94 ms (CPU 92158.87 ms)
+
+[TimeMeasurement] spinlock Threads=50 N=1000000 Lauf 10
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 7784.75 ms (CPU 89703.51 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: spinlock Threads=50 N=1000000
+[TimeMeasurement]   10 Läufe | Median 7842.01 ms | Streuung 1309.86 ms | CPU-Median 90647.67 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 1
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.36 ms (CPU 2.12 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 2
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.22 ms (CPU 2.10 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 3
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.89 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 4
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.13 ms (CPU 1.90 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 5
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.14 ms (CPU 1.84 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 6
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.16 ms (CPU 1.81 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 7
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.00 ms (CPU 1.69 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 8
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.02 ms (CPU 1.73 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 9
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.01 ms (CPU 1.73 ms)
+
+[TimeMeasurement] local Threads=50 N=1000000 Lauf 10
+Endstand: 50000000 (erwartet: 50000000)
+[TimeMeasurement] Dauer: 1.01 ms (CPU 1.69 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: local Threads=50 N=1000000
+[TimeMeasurement]   10 Läufe | Median 1.13 ms | Streuung 0.36 ms | CPU-Median 1.83 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+

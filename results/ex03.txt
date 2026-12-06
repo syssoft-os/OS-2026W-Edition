@@ -1,0 +1,239 @@
+
+=========== 3: Kontotransfers ===========
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 1
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.13 ms (CPU 4.13 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 2
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.43 ms (CPU 4.43 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 3
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.17 ms (CPU 4.13 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 4
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.16 ms (CPU 4.13 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 5
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.43 ms (CPU 4.11 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 6
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.25 ms (CPU 4.16 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 7
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.16 ms (CPU 4.14 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 8
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.12 ms (CPU 4.10 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 9
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.14 ms (CPU 4.13 ms)
+
+[TimeMeasurement] Threads=1 Konten=10 Überweisungen/Thread=100000 Lauf 10
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 100000 (erfolgreich 87906, mangels Deckung abgelehnt 12094)
+[TimeMeasurement] Dauer: 4.15 ms (CPU 4.11 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Threads=1 Konten=10 Überweisungen/Thread=100000
+[TimeMeasurement]   10 Läufe | Median 4.16 ms | Streuung 0.32 ms | CPU-Median 4.13 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 1
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262691, mangels Deckung abgelehnt 37309)
+[TimeMeasurement] Dauer: 30.43 ms (CPU 65.28 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 2
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262632, mangels Deckung abgelehnt 37368)
+[TimeMeasurement] Dauer: 23.81 ms (CPU 53.78 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 3
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 263270, mangels Deckung abgelehnt 36730)
+[TimeMeasurement] Dauer: 29.58 ms (CPU 64.76 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 4
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262797, mangels Deckung abgelehnt 37203)
+[TimeMeasurement] Dauer: 30.64 ms (CPU 66.11 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 5
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262348, mangels Deckung abgelehnt 37652)
+[TimeMeasurement] Dauer: 22.59 ms (CPU 51.10 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 6
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262309, mangels Deckung abgelehnt 37691)
+[TimeMeasurement] Dauer: 25.10 ms (CPU 55.53 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 7
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262080, mangels Deckung abgelehnt 37920)
+[TimeMeasurement] Dauer: 27.88 ms (CPU 60.37 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 8
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262367, mangels Deckung abgelehnt 37633)
+[TimeMeasurement] Dauer: 30.60 ms (CPU 65.93 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 9
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262398, mangels Deckung abgelehnt 37602)
+[TimeMeasurement] Dauer: 24.32 ms (CPU 54.01 ms)
+
+[TimeMeasurement] Threads=3 Konten=10 Überweisungen/Thread=100000 Lauf 10
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 300000 (erfolgreich 262082, mangels Deckung abgelehnt 37918)
+[TimeMeasurement] Dauer: 22.61 ms (CPU 48.79 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Threads=3 Konten=10 Überweisungen/Thread=100000
+[TimeMeasurement]   10 Läufe | Median 26.49 ms | Streuung 8.05 ms | CPU-Median 57.95 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 1
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 902984, mangels Deckung abgelehnt 97016)
+[TimeMeasurement] Dauer: 163.62 ms (CPU 890.41 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 2
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 903234, mangels Deckung abgelehnt 96766)
+[TimeMeasurement] Dauer: 164.65 ms (CPU 896.20 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 3
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 902607, mangels Deckung abgelehnt 97393)
+[TimeMeasurement] Dauer: 160.38 ms (CPU 844.51 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 4
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 903432, mangels Deckung abgelehnt 96568)
+[TimeMeasurement] Dauer: 164.16 ms (CPU 881.49 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 5
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 903400, mangels Deckung abgelehnt 96600)
+[TimeMeasurement] Dauer: 163.57 ms (CPU 891.45 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 6
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 902586, mangels Deckung abgelehnt 97414)
+[TimeMeasurement] Dauer: 165.22 ms (CPU 896.37 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 7
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 902426, mangels Deckung abgelehnt 97574)
+[TimeMeasurement] Dauer: 164.74 ms (CPU 904.17 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 8
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 903611, mangels Deckung abgelehnt 96389)
+[TimeMeasurement] Dauer: 163.73 ms (CPU 897.53 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 9
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 901491, mangels Deckung abgelehnt 98509)
+[TimeMeasurement] Dauer: 164.90 ms (CPU 894.45 ms)
+
+[TimeMeasurement] Threads=10 Konten=3 Überweisungen/Thread=100000 Lauf 10
+Summe: 3000 (erwartet: 3000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 902986, mangels Deckung abgelehnt 97014)
+[TimeMeasurement] Dauer: 165.58 ms (CPU 895.73 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Threads=10 Konten=3 Überweisungen/Thread=100000
+[TimeMeasurement]   10 Läufe | Median 164.41 ms | Streuung 5.20 ms | CPU-Median 895.09 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 1
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 876020, mangels Deckung abgelehnt 123980)
+[TimeMeasurement] Dauer: 169.69 ms (CPU 578.55 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 2
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 875804, mangels Deckung abgelehnt 124196)
+[TimeMeasurement] Dauer: 170.68 ms (CPU 577.75 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 3
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 875276, mangels Deckung abgelehnt 124724)
+[TimeMeasurement] Dauer: 170.56 ms (CPU 573.15 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 4
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 875495, mangels Deckung abgelehnt 124505)
+[TimeMeasurement] Dauer: 159.88 ms (CPU 507.23 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 5
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 874607, mangels Deckung abgelehnt 125393)
+[TimeMeasurement] Dauer: 155.24 ms (CPU 527.69 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 6
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 875556, mangels Deckung abgelehnt 124444)
+[TimeMeasurement] Dauer: 163.14 ms (CPU 562.38 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 7
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 872116, mangels Deckung abgelehnt 127884)
+[TimeMeasurement] Dauer: 169.69 ms (CPU 580.81 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 8
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 873492, mangels Deckung abgelehnt 126508)
+[TimeMeasurement] Dauer: 161.62 ms (CPU 553.54 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 9
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 876359, mangels Deckung abgelehnt 123641)
+[TimeMeasurement] Dauer: 169.21 ms (CPU 584.94 ms)
+
+[TimeMeasurement] Threads=10 Konten=10 Überweisungen/Thread=100000 Lauf 10
+Summe: 10000 (erwartet: 10000), negative Konten: 0, falsche Übersichten: 0/100, vorgeschlagen 1000000 (erfolgreich 874747, mangels Deckung abgelehnt 125253)
+[TimeMeasurement] Dauer: 170.54 ms (CPU 591.59 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Threads=10 Konten=10 Überweisungen/Thread=100000
+[TimeMeasurement]   10 Läufe | Median 169.45 ms | Streuung 15.43 ms | CPU-Median 575.45 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+
+=========== 3: Deadlock-Demo ===========
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 1
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.17 ms (CPU 0.18 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 2
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.15 ms (CPU 0.12 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 3
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.17 ms (CPU 0.13 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 4
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.16 ms (CPU 0.15 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 5
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.17 ms (CPU 0.14 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 6
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.19 ms (CPU 0.16 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 7
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.18 ms (CPU 0.16 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 8
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.18 ms (CPU 0.16 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 9
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.17 ms (CPU 0.16 ms)
+
+[TimeMeasurement] Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0) Lauf 10
+Thread A (0->1): Timeout, Thread B (1->0): Timeout (erwartet: beide Timeout)
+[TimeMeasurement] Dauer: 1000.19 ms (CPU 0.20 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Deadlock-Demo (Sperrreihenfolge 0->1 gegen 1->0)
+[TimeMeasurement]   10 Läufe | Median 1000.17 ms | Streuung 0.05 ms | CPU-Median 0.16 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+

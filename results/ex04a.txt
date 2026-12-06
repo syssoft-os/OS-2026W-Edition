@@ -1,0 +1,284 @@
+
+=========== 4A: Synchronisationsmechanismus (wiederverwendbare Barriere) ===========
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 1
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.12 ms (CPU 0.12 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 2
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 3
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.06 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 4
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 5
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 6
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.04 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 7
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 8
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.04 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 9
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=1 Runden=1000 Lauf 10
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Blockierende Barriere: Teilnehmer=1 Runden=1000
+[TimeMeasurement]   10 Läufe | Median 0.05 ms | Streuung 0.08 ms | CPU-Median 0.05 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 1
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 112.70 ms (CPU 222.94 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 2
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 115.41 ms (CPU 232.06 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 3
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 118.37 ms (CPU 237.97 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 4
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 106.96 ms (CPU 216.33 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 5
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 109.12 ms (CPU 217.49 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 6
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 110.47 ms (CPU 219.39 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 7
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 115.91 ms (CPU 225.47 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 8
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 114.80 ms (CPU 227.56 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 9
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 117.61 ms (CPU 228.29 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=4 Runden=10000 Lauf 10
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 119.37 ms (CPU 233.78 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Blockierende Barriere: Teilnehmer=4 Runden=10000
+[TimeMeasurement]   10 Läufe | Median 115.10 ms | Streuung 12.41 ms | CPU-Median 226.51 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 1
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 37.71 ms (CPU 73.03 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 2
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 46.49 ms (CPU 81.14 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 3
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 34.34 ms (CPU 70.67 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 4
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 33.96 ms (CPU 70.54 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 5
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 35.17 ms (CPU 71.26 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 6
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 34.02 ms (CPU 69.50 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 7
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 34.65 ms (CPU 68.74 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 8
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 44.44 ms (CPU 77.25 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 9
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 34.40 ms (CPU 68.72 ms)
+
+[TimeMeasurement] Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 10
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 35.36 ms (CPU 70.42 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Blockierende Barriere: Teilnehmer=8 Runden=1000 (ungleich schnell)
+[TimeMeasurement]   10 Läufe | Median 34.91 ms | Streuung 12.53 ms | CPU-Median 70.60 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 1
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.10 ms (CPU 0.11 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 2
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 3
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.06 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 4
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 5
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 6
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 7
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 8
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 9
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.06 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=1 Runden=1000 Lauf 10
+Veraltete Slots: 0 von 1000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 0.05 ms (CPU 0.05 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Spin Barrier: Teilnehmer=1 Runden=1000
+[TimeMeasurement]   10 Läufe | Median 0.05 ms | Streuung 0.05 ms | CPU-Median 0.06 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 1
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.39 ms (CPU 33.16 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 2
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.17 ms (CPU 32.42 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 3
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.30 ms (CPU 32.84 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 4
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.49 ms (CPU 33.60 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 5
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 9.33 ms (CPU 36.01 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 6
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 7.97 ms (CPU 31.62 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 7
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.52 ms (CPU 33.61 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 8
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.36 ms (CPU 33.11 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 9
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 9.53 ms (CPU 36.55 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=4 Runden=10000 Lauf 10
+Veraltete Slots: 0 von 160000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 8.13 ms (CPU 32.23 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Spin Barrier: Teilnehmer=4 Runden=10000
+[TimeMeasurement]   10 Läufe | Median 8.37 ms | Streuung 1.56 ms | CPU-Median 33.14 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 1
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 19.07 ms (CPU 89.12 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 2
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 20.44 ms (CPU 98.87 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 3
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 26.33 ms (CPU 140.57 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 4
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 21.16 ms (CPU 104.17 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 5
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 19.82 ms (CPU 95.00 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 6
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 17.01 ms (CPU 75.09 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 7
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 21.17 ms (CPU 104.60 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 8
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 18.93 ms (CPU 88.33 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 9
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 20.47 ms (CPU 98.58 ms)
+
+[TimeMeasurement] Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell) Lauf 10
+Veraltete Slots: 0 von 64000 Prüfungen (erwartet: 0)
+[TimeMeasurement] Dauer: 17.07 ms (CPU 74.45 ms)
+
+[TimeMeasurement] ------------------------------------------------------------
+[TimeMeasurement] Zusammenfassung: Spin Barrier: Teilnehmer=8 Runden=1000 (ungleich schnell)
+[TimeMeasurement]   10 Läufe | Median 20.13 ms | Streuung 9.33 ms | CPU-Median 96.79 ms
+[TimeMeasurement] ------------------------------------------------------------
+
+
+
